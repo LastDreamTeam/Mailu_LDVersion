@@ -3,785 +3,2642 @@ msgid ""
 msgstr ""
 "Project-Id-Version:  Mailu\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2022-05-22 18:47+0200\n"
+"POT-Creation-Date: 2026-12-18 19:20+0800\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: darkclip <darkclip@gmail.com>\n"
 "Language: zh\n"
 "Language-Team: \n"
-"Plural-Forms: nplurals=1; plural=0\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Generated-By: Babel 2.3.4\n"
+"Generated-By: Babel 2.19.0\n"
 
-#: mailu/sso/forms.py:8 mailu/ui/forms.py:91
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/oauth2.py:43
+msgid "Read and manage mail with IMAP"
+msgstr "使用 IMAP 读取和管理邮件"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/oauth2.py:44
+msgid "Retrieve mail with POP3"
+msgstr "使用 POP3 收取邮件"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/oauth2.py:45
+msgid "Send mail with SMTP"
+msgstr "使用 SMTP 发送邮件"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/oauth2.py:46
+msgid "Manage server-side mail filters with Sieve"
+msgstr "使用 Sieve 管理服务端邮件过滤规则"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/oauth2.py:48
+msgid "Allow this app to refresh access without asking you to sign in again"
+msgstr "允许此应用刷新访问权限而无需再次登录"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/oauth2.py:60
+msgid "Allow access"
+msgstr "允许访问"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/oauth2.py:61
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/confirm.html:16
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/macros.html:122
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/quarantine/confirm_delete.html:19
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/quarantine/release.html:18
+msgid "Cancel"
+msgstr "取消"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/oauth2.py:353
+msgid "Choose at least one mail access scope."
+msgstr "请至少选择一项邮件访问权限范围。"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/passkeys.py:160
+msgid "PQC_SAFE requires RSA passkeys to use at least 3072-bit keys."
+msgstr "PQC_SAFE 要求 RSA 通行密钥至少使用 3072 位密钥。"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/passkeys.py:168
+msgid "This authenticator is blocked by the domain AAGUID policy. Ask the domain administrator to allow its AAGUID."
+msgstr "此认证器被域 AAGUID 策略拦截，请联系域管理员放行其 AAGUID。"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/passkeys.py:176
+msgid "This domain only allows device-bound passkeys, but this authenticator is synced, backed up, or reports a multi-device credential."
+msgstr "此域仅允许设备绑定型通行密钥，但该认证器为同步/已备份或多设备凭据。"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/passkeys.py:182
+#, python-format
+msgid "This passkey does not meet the domain backup policy: %(reasons)s."
+msgstr "此通行密钥不符合域备份策略：%(reasons)s。"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/passkeys.py:188
+msgid "the domain requires an attestation statement, but this authenticator provided none"
+msgstr "该域要求提供认证器证明声明，但此认证器未提供"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/passkeys.py:190
+msgid "the domain denies attestation statements, but this authenticator provided one"
+msgstr "该域禁止认证器证明声明，但此认证器提供了证明"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/passkeys.py:192
+#, python-format
+msgid "Attestation policy rejected this passkey: %(detail)s."
+msgstr "认证证明策略拒绝了此通行密钥：%(detail)s。"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/passkeys.py:297
+msgid "the domain requires a backup-eligible passkey, but this passkey is not backup-eligible"
+msgstr "该域要求通行密钥支持备份，但此通行密钥不支持备份"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/passkeys.py:299
+msgid "the domain denies backup-eligible passkeys, but this passkey is backup-eligible"
+msgstr "该域禁止支持备份的通行密钥，但此通行密钥支持备份"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/passkeys.py:301
+msgid "the domain requires a currently backed-up passkey, but this passkey is not backed up"
+msgstr "该域要求通行密钥处于已备份状态，但此通行密钥尚未备份"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/passkeys.py:303
+msgid "the domain denies currently backed-up passkeys, but this passkey is backed up"
+msgstr "该域禁止已备份的通行密钥，但此通行密钥处于已备份状态"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/utils.py:668
+msgid "This password is too short."
+msgstr "密码长度过短。"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/utils.py:674
+#, python-format
+msgid "This password appears in %(breaches)s data breaches! It is not unique; please change it."
+msgstr "此密码曾出现在 %(breaches)s 次数据泄露事件中，安全性不足，请更换密码。"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/sso/forms.py:6
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/forms.py:224
 msgid "E-mail"
 msgstr "电子邮件"
 
-#: mailu/sso/forms.py:9 mailu/ui/forms.py:108 mailu/ui/forms.py:128
-#: mailu/ui/forms.py:135 mailu/ui/forms.py:197
-#: mailu/ui/templates/client.html:32 mailu/ui/templates/client.html:57
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/sso/forms.py:7
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/forms.py:239
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/forms.py:262
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/forms.py:269
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/forms.py:363
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/client.html:82
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/user/signup.html:30
 msgid "Password"
 msgstr "密码"
 
-#: mailu/sso/forms.py:11 mailu/sso/forms.py:12 mailu/sso/templates/login.html:4
-#: mailu/ui/templates/sidebar.html:142
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/sso/forms.py:8
+msgid "After sign-in"
+msgstr "登录后进入"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/sso/forms.py:8
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/sidebar.html:151
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/user/settings.html:26
+msgid "Webmail"
+msgstr "网页邮箱"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/sso/forms.py:8
+msgid "Account settings"
+msgstr "账户设置"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/sso/forms.py:9
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/sso/forms.py:11
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/sso/forms.py:12
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/sso/templates/base_sso.html:7
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/sso/templates/base_sso.html:19
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/sso/templates/login.html:4
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/sso/templates/sidebar_sso.html:50
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/sidebar.html:202
 msgid "Sign in"
 msgstr "登录"
 
-#: mailu/sso/forms.py:15 mailu/ui/forms.py:134
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/sso/forms.py:15
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/forms.py:268
 msgid "Current password"
 msgstr "当前密码"
 
-#: mailu/sso/forms.py:16
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/sso/forms.py:16
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/sso/forms.py:23
 msgid "New password"
 msgstr "新密码"
 
-#: mailu/sso/forms.py:17
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/sso/forms.py:17
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/sso/forms.py:24
 msgid "New password (again)"
 msgstr "新密码（重复）"
 
-#: mailu/sso/templates/base_sso.html:8 mailu/ui/templates/base.html:8
-msgid "Admin page for"
-msgstr "管理页 -"
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/sso/forms.py:19
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/sso/templates/base_sso.html:7
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/sso/templates/base_sso.html:19
+msgid "Change password"
+msgstr "修改密码"
 
-#: mailu/sso/templates/base_sso.html:19 mailu/ui/templates/base.html:19
-msgid "toggle sidebar"
-msgstr "切换侧边栏"
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/sso/forms.py:28
+msgid "Set password"
+msgstr "设置密码"
 
-#: mailu/sso/templates/base_sso.html:37 mailu/ui/templates/base.html:37
-msgid "change language"
-msgstr "更换语言"
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/sso/templates/account_setup.html:3
+msgid "Set up your account"
+msgstr "初始化你的账户"
 
-#: mailu/sso/templates/sidebar_sso.html:4 mailu/ui/templates/sidebar.html:94
-msgid "Go to"
-msgstr "转到"
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/sso/templates/account_setup.html:6
+msgid "Set up sign-in for"
+msgstr "为以下账户设置登录方式："
 
-#: mailu/sso/templates/sidebar_sso.html:9 mailu/ui/templates/client.html:4
-#: mailu/ui/templates/sidebar.html:50 mailu/ui/templates/sidebar.html:107
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/sso/templates/account_setup.html:10
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/sso/templates/pw_change.html:7
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/user/passkey_create.html:14
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/user/passkeys.html:64
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/user/password.html:16
+msgid "Password changes and passkey creation are disabled for this user on the demo server. You can create other users to try these features."
+msgstr "演示服务器已禁用此用户的密码修改与通行密钥创建功能。你可以新建其他用户来体验这些功能。"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/sso/templates/account_setup.html:15
+msgid "Set a password"
+msgstr "设置密码"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/sso/templates/account_setup.html:25
+msgid "Or set up a passkey"
+msgstr "或设置通行密钥"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/sso/templates/account_setup.html:29
+msgid "A passkey is required for this account. Set one up to continue."
+msgstr "此账户必须使用通行密钥，请先设置一个以继续。"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/sso/templates/account_setup.html:36
+msgid "Passkey name"
+msgstr "通行密钥名称"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/sso/templates/account_setup.html:37
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/user/passkey_create.html:23
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/user/passkeys.html:7
+msgid "New passkey"
+msgstr "新建通行密钥"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/sso/templates/account_setup.html:39
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/user/passkeys.html:7
+msgid "Set up a passkey"
+msgstr "设置通行密钥"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/sso/templates/account_setup.html:64
+msgid "This browser does not support passkey registration."
+msgstr "当前浏览器不支持注册通行密钥。"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/sso/templates/account_setup.html:88
+msgid "Passkey registration succeeded but no login redirect was returned."
+msgstr "通行密钥注册成功，但未返回登录跳转地址。"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/sso/templates/account_setup.html:91
+msgid "Passkey setup was cancelled or timed out. Start again and complete the prompt on your device."
+msgstr "通行密钥设置已取消或超时，请重新开始并在设备上完成验证提示。"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/sso/templates/account_setup.html:92
+msgid "Passkey registration failed."
+msgstr "通行密钥注册失败。"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/sso/templates/base_sso.html:4
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/base.html:4
+msgid "Show password"
+msgstr "显示密码"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/sso/templates/base_sso.html:4
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/base.html:4
+msgid "Copied"
+msgstr "已复制"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/sso/templates/base_sso.html:4
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/base.html:4
+msgid "Copy failed. Select and copy the text."
+msgstr "复制失败，请手动选中并复制文本。"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/sso/templates/base_sso.html:24
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/sso/templates/sidebar_sso.html:9
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/client.html:4
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/sidebar.html:90
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/sidebar.html:159
 msgid "Client setup"
 msgstr "客户端设置"
 
-#: mailu/sso/templates/sidebar_sso.html:16 mailu/ui/templates/sidebar.html:114
-msgid "Website"
-msgstr "网站"
-
-#: mailu/sso/templates/sidebar_sso.html:22 mailu/ui/templates/sidebar.html:120
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/sso/templates/base_sso.html:24
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/sso/templates/sidebar_sso.html:22
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/sidebar.html:180
 msgid "Help"
 msgstr "帮助"
 
-#: mailu/sso/templates/sidebar_sso.html:35
-#: mailu/ui/templates/domain/signup.html:4 mailu/ui/templates/sidebar.html:127
-msgid "Register a domain"
-msgstr "注册域名"
-
-#: mailu/sso/templates/sidebar_sso.html:49 mailu/ui/forms.py:111
-#: mailu/ui/templates/sidebar.html:149 mailu/ui/templates/user/signup.html:4
-#: mailu/ui/templates/user/signup_domain.html:4
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/sso/templates/base_sso.html:25
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/sso/templates/sidebar_sso.html:64
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/forms.py:242
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/sidebar.html:209
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/user/signup.html:4
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/user/signup_domain.html:4
 msgid "Sign up"
 msgstr "注册"
 
-#: mailu/ui/forms.py:34 mailu/ui/forms.py:37
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/sso/templates/base_sso.html:26
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/sso/templates/sidebar_sso.html:35
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/domain/signup.html:4
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/sidebar.html:187
+msgid "Register a domain"
+msgstr "注册域名"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/sso/templates/base_sso.html:27
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/sso/templates/sidebar_sso.html:43
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/sidebar.html:8
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/sidebar.html:195
+msgid "Sign out"
+msgstr "登出"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/sso/templates/base_sso.html:30
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/base.html:39
+msgid "change language"
+msgstr "更换语言"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/sso/templates/login.html:8
+msgid "or"
+msgstr "或"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/sso/templates/login.html:9
+msgid "Use a passkey"
+msgstr "使用通行密钥登录"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/sso/templates/login.html:70
+msgid "This server requires passkey sign-in. Use a supported browser or device; accounts without a passkey need an account setup link from an administrator."
+msgstr "此服务器要求使用通行密钥登录。请使用支持的浏览器或设备；尚未配置通行密钥的账户需要向管理员获取初始化链接。"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/sso/templates/login.html:78
+msgid "Waiting for passkey..."
+msgstr "正在等待通行密钥验证..."
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/sso/templates/login.html:105
+msgid "This browser does not support passkey sign-in. Use a supported browser or device."
+msgstr "当前浏览器不支持通行密钥登录，请使用支持的浏览器或设备。"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/sso/templates/login.html:106
+msgid "This browser does not support passkey sign-in. Use your email and password instead."
+msgstr "当前浏览器不支持通行密钥登录，请改用邮箱和密码登录。"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/sso/templates/login.html:127
+msgid "No passkey was selected. Try again."
+msgstr "未选择通行密钥，请重试。"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/sso/templates/login.html:128
+msgid "No passkey was selected. Try again or sign in with your password."
+msgstr "未选择通行密钥，请重试或改用密码登录。"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/sso/templates/login.html:134
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/sso/templates/login.html:177
+msgid "No passkey was selected, it was unavailable, or the request timed out. Try again."
+msgstr "未选择通行密钥、通行密钥不可用或请求超时，请重试。"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/sso/templates/login.html:135
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/sso/templates/login.html:178
+msgid "No passkey was selected, it was unavailable, or the request timed out. Try again, or sign in with your email and password."
+msgstr "未选择通行密钥、通行密钥不可用或请求超时，请重试或改用邮箱和密码登录。"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/sso/templates/login.html:137
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/sso/templates/login.html:180
+msgid "Passkey sign-in is blocked for this site. Check that you are using the configured Mailu hostname over HTTPS."
+msgstr "此站点的通行密钥登录被拦截，请确认正通过 HTTPS 访问已配置的 Mailu 主机名。"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/sso/templates/login.html:140
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/sso/templates/login.html:183
+msgid "This browser or device does not support passkey sign-in. Use a supported browser or device."
+msgstr "当前浏览器或设备不支持通行密钥登录，请改用受支持的浏览器或设备。"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/sso/templates/login.html:141
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/sso/templates/login.html:184
+msgid "This browser or device does not support passkey sign-in. Use a supported browser or sign in with your password."
+msgstr "当前浏览器或设备不支持通行密钥登录，请改用受支持的浏览器或使用密码登录。"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/sso/templates/login.html:143
+msgid "Passkey sign-in failed. Try again."
+msgstr "通行密钥登录失败，请重试。"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/sso/templates/login.html:143
+msgid "Passkey sign-in failed. Try again or use your password."
+msgstr "通行密钥登录失败，请重试或使用密码登录。"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/sso/templates/login.html:186
+msgid "Passkey autofill sign-in failed. Select “Use a passkey” to try again."
+msgstr "通行密钥自动填充登录失败，请点击“使用通行密钥登录”重试。"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/sso/templates/pw_change.html:18
+msgid "Set up a passkey instead"
+msgstr "改用通行密钥设置"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/sso/templates/sidebar_sso.html:4
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/sidebar.html:146
+msgid "Go to"
+msgstr "转到"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/sso/templates/sidebar_sso.html:16
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/sidebar.html:174
+msgid "Website"
+msgstr "网站"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/sso/templates/oauth2/authorize.html:4
+msgid "Authorize mail access"
+msgstr "授权邮件访问"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/sso/templates/oauth2/authorize.html:8
+#, python-format
+msgid "%(sitename)s is asking you to allow the mail application identified by public client ID <code>mailu</code> to access the mailbox for %(email)s."
+msgstr "%(sitename)s 正在请求你允许公共客户端 ID 为 <code>mailu</code> 的邮件应用访问邮箱 %(email)s。"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/sso/templates/oauth2/authorize.html:9
+msgid "This public client ID does not verify the name or identity of the application requesting access."
+msgstr "此公共客户端 ID 不会验证发起请求的应用程序名称或身份。"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/sso/templates/oauth2/authorize.html:13
+msgid "Choose what this app can access"
+msgstr "选择此应用可访问的内容"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/sso/templates/oauth2/authorize.html:14
+msgid "Mail access scopes"
+msgstr "邮件访问权限范围"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/sso/templates/oauth2/authorize.html:24
+msgid "Offline access lets the app refresh its access token without asking you to sign in again. If you turn it off, you will need to authorize the app again after the access token expires."
+msgstr "离线访问允许应用在不要求重新登录的情况下刷新访问令牌。如果关闭此项，访问令牌过期后需要重新授权。"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/sso/views/base.py:41
+msgid "After signing in, you will be redirected to approve this mail app’s requested access."
+msgstr "登录后将自动跳转以确认此邮件应用的访问授权请求。"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/sso/views/base.py:69
+msgid "Too many attempts from your IP (rate-limit)"
+msgstr "来自你当前 IP 的尝试次数过多（已触发频率限制）"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/sso/views/base.py:72
+msgid "Too many attempts for this user (rate-limit)"
+msgstr "该用户的尝试次数过多（已触发频率限制）"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/sso/views/base.py:81
+#, python-brace-format
+msgid "For phishing-resistant sign-in, use a passkey next time. <a href=\"{}\">Manage passkeys</a>."
+msgstr "为了防范钓鱼攻击，建议下次使用通行密钥登录。<a href=\"{}\">管理通行密钥</a>。"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/sso/views/base.py:107
+msgid "This account uses passkeys. Select “Use a passkey” to sign in."
+msgstr "此账户已启用通行密钥，请选择“使用通行密钥登录”。"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/sso/views/base.py:110
+msgid "Wrong e-mail or password"
+msgstr "邮箱或密码错误"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/sso/views/base.py:122
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/views/users.py:208
+msgid "Password sign-in is disabled because passkeys are required."
+msgstr "由于已强制要求使用通行密钥，密码登录已禁用。"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/sso/views/base.py:134
+msgid "The new password can't be the same as the old password"
+msgstr "新密码不能与旧密码相同"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/sso/views/base.py:137
+msgid "The new passwords don't match"
+msgstr "两次输入的新密码不一致"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/sso/views/base.py:148
+msgid "The current password is incorrect!"
+msgstr "当前密码不正确！"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/sso/views/passkeys.py:137
+msgid "That email address is no longer available. Start signup again with a different address."
+msgstr "该邮箱地址已不可用，请更换其他地址重新注册。"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/sso/views/passkeys.py:197
+msgid "Your account is ready. You can now sign in with your passkey."
+msgstr "你的账户已准备就绪，现在可以使用通行密钥登录。"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/sso/views/passkeys.py:253
+msgid "Passkey added. You can now sign in."
+msgstr "通行密钥已添加，现在可以登录了。"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/sso/views/passkeys.py:271
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/forms.py:19
+msgid "Passwords should not start or end with whitespaces"
+msgstr "密码首尾不能包含空白字符"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/sso/views/passkeys.py:283
+msgid "Password set. You can now sign in."
+msgstr "密码已设置，现在可以登录了。"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/sso/views/passkeys.py:367
+msgid "This passkey is not available for an enabled account. Check the email address and choose a passkey registered to that account."
+msgstr "此通行密钥未绑定到已启用的账户，请核对邮箱地址并选择该账户注册的通行密钥。"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/sso/views/passkeys.py:380
+msgid "This authenticator is blocked by the domain AAGUID policy. Ask your domain administrator to allow this authenticator."
+msgstr "此认证器被域 AAGUID 策略阻止，请联系域管理员放行该认证器。"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/sso/views/passkeys.py:409
+msgid "This domain requires user verification. Retry and complete PIN, biometric, or device verification on your passkey."
+msgstr "此域要求用户验证，请重试并在设备上完成 PIN、生物识别或设备验证。"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/sso/views/passkeys.py:414
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/sso/views/passkeys.py:446
+msgid "This domain requires the passkey signature counter to increase, but it did not. Use another passkey or ask your domain administrator to change this requirement."
+msgstr "此域要求通行密钥签名计数器递增，但该认证器未递增。请更换其他通行密钥或联系域管理员调整此项策略。"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/sso/views/passkeys.py:419
+msgid "The passkey response could not be verified. Its signature, site, or sign-in challenge did not match; check the Mailu hostname and try again."
+msgstr "无法验证通行密钥响应：签名、站点或登录质询不匹配，请检查 Mailu 主机名后重试。"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/sso/views/passkeys.py:434
+#, python-format
+msgid "This passkey does not meet the domain backup policy: %(reasons)s. Change the backup eligibility or backup state policy, or use a passkey that meets it."
+msgstr "此通行密钥不符合域备份策略：%(reasons)s。请调整备份资格/状态策略，或更换符合要求的通行密钥。"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/sso/views/passkeys.py:463
+msgid "This domain only allows device-bound passkeys. This passkey is synced, backed up, or reported as a multi-device credential; use a device-bound passkey or ask your domain administrator to change this requirement."
+msgstr "此域仅允许设备绑定型通行密钥，但当前通行密钥为同步、已备份或多设备凭据。请改用设备绑定型通行密钥或联系域管理员调整策略。"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/forms.py:24
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/forms.py:42
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/forms.py:45
 msgid "Invalid email address."
 msgstr "无效的邮件地址"
 
-#: mailu/ui/forms.py:47
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/forms.py:55
 msgid "Invalid list of folders."
 msgstr "无效的文件夹列表"
 
-#: mailu/ui/forms.py:56
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/forms.py:64
 msgid "Confirm"
 msgstr "确认"
 
-#: mailu/ui/forms.py:59 mailu/ui/forms.py:69
-#: mailu/ui/templates/domain/details.html:26
-#: mailu/ui/templates/domain/list.html:19 mailu/ui/templates/relay/list.html:18
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/forms.py:69
+msgid "Trusted ARC signer domains"
+msgstr "受信任的 ARC 签名域名"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/forms.py:70
+msgid "Greylist whitelist IPs and CIDRs"
+msgstr "灰名单白名单 IP 与 CIDR"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/forms.py:71
+msgid "Greylist whitelist domains"
+msgstr "灰名单白名单域名"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/forms.py:72
+msgid "URL patterns to reject"
+msgstr "拒绝的 URL 正则规则"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/forms.py:73
+msgid "Blacklisted sender domains"
+msgstr "发件人黑名单域名"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/forms.py:74
+msgid "Whitelisted sender domains"
+msgstr "发件人白名单域名"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/forms.py:75
+msgid "URL redirector domains"
+msgstr "URL 重定向域名"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/forms.py:76
+msgid "Enable quarantine summary emails"
+msgstr "启用隔离邮件摘要通知"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/forms.py:77
+msgid "Summary frequency"
+msgstr "摘要发送频率"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/forms.py:78
+msgid "Every day"
+msgstr "每天"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/forms.py:79
+msgid "Every week"
+msgstr "每周"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/forms.py:80
+msgid "Every month"
+msgstr "每月"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/forms.py:82
+msgid "Summary email subject"
+msgstr "摘要邮件主题"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/forms.py:84
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/forms.py:373
+msgid "Enter a subject on one line."
+msgstr "请在一行内输入主题。"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/forms.py:86
+msgid "Summary email template (HTML)"
+msgstr "摘要邮件模板（HTML）"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/forms.py:89
+msgid "Send me a test"
+msgstr "向我发送测试邮件"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/forms.py:90
+msgid "Save spam settings"
+msgstr "保存反垃圾设置"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/forms.py:98
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/forms.py:202
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/domain/details.html:20
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/domain/list.html:19
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/relay/list.html:18
 msgid "Domain name"
 msgstr "域名"
 
-#: mailu/ui/forms.py:60
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/forms.py:99
 msgid "Maximum user count"
 msgstr "最大用户数"
 
-#: mailu/ui/forms.py:61
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/forms.py:100
 msgid "Maximum alias count"
 msgstr "最大别名数"
 
-#: mailu/ui/forms.py:62
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/forms.py:101
 msgid "Maximum user quota"
 msgstr "最大用户配额"
 
-#: mailu/ui/forms.py:63
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/forms.py:102
+msgid "Maximum domain storage"
+msgstr "域名最大存储配额"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/forms.py:103
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/domain/list.html:24
 msgid "Enable sign-up"
 msgstr "启用注册"
 
-#: mailu/ui/forms.py:64 mailu/ui/forms.py:86 mailu/ui/forms.py:100
-#: mailu/ui/forms.py:155 mailu/ui/forms.py:175
-#: mailu/ui/templates/alias/list.html:22 mailu/ui/templates/domain/list.html:22
-#: mailu/ui/templates/relay/list.html:20 mailu/ui/templates/token/list.html:21
-#: mailu/ui/templates/user/list.html:24
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/forms.py:104
+msgid "Enable Global Anonymous Email Service"
+msgstr "启用全局匿名邮箱服务"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/forms.py:105
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/forms.py:152
+msgid "Require all users to enroll a passkey"
+msgstr "要求所有用户注册通行密钥"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/forms.py:106
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/forms.py:153
+msgid "Enforce AAGUID restrictions"
+msgstr "强制启用 AAGUID 限制"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/forms.py:107
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/forms.py:154
+msgid "AAGUID list behavior"
+msgstr "AAGUID 列表策略"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/forms.py:108
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/forms.py:155
+msgid "Allow only listed AAGUIDs"
+msgstr "仅允许列表中的 AAGUID"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/forms.py:109
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/forms.py:156
+msgid "Block listed AAGUIDs"
+msgstr "拦截列表中的 AAGUID"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/forms.py:111
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/forms.py:158
+msgid "AAGUIDs (one UUID per line)"
+msgstr "AAGUID 列表（每行一个 UUID）"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/forms.py:112
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/forms.py:159
+msgid "Require user verification (PIN or biometrics)"
+msgstr "要求用户验证（PIN 或生物识别）"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/forms.py:113
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/forms.py:160
+msgid "Backup eligibility policy"
+msgstr "备份资格策略"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/forms.py:114
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/forms.py:119
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/forms.py:125
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/forms.py:161
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/forms.py:166
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/forms.py:172
+msgid "Optional"
+msgstr "可选"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/forms.py:115
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/forms.py:162
+msgid "Require backup-eligible passkeys"
+msgstr "要求支持备份的通行密钥"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/forms.py:116
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/forms.py:163
+msgid "Deny backup-eligible passkeys"
+msgstr "拒绝支持备份的通行密钥"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/forms.py:118
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/forms.py:165
+msgid "Backup state policy"
+msgstr "备份状态策略"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/forms.py:120
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/forms.py:167
+msgid "Require passkeys to be currently backed up"
+msgstr "要求通行密钥当前已备份"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/forms.py:121
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/forms.py:168
+msgid "Deny currently backed-up passkeys"
+msgstr "拒绝当前已备份的通行密钥"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/forms.py:123
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/forms.py:170
+msgid "Require signature counter to increase at every login"
+msgstr "要求每次登录时签名计数器递增"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/forms.py:124
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/forms.py:171
+msgid "Authenticator attestation policy"
+msgstr "认证器证明策略"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/forms.py:126
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/forms.py:173
+msgid "Require an attestation statement"
+msgstr "要求提供证明声明"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/forms.py:127
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/forms.py:174
+msgid "Deny an attestation statement"
+msgstr "拒绝提供证明声明"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/forms.py:129
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/forms.py:176
+msgid "Only allow device-bound passkeys"
+msgstr "仅允许设备绑定型通行密钥"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/forms.py:131
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/forms.py:177
+msgid "Resident passkey preference"
+msgstr "常驻通行密钥偏好"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/forms.py:132
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/forms.py:178
+msgid "Discouraged"
+msgstr "不建议"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/forms.py:133
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/forms.py:179
+msgid "Preferred"
+msgstr "优先"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/forms.py:134
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/forms.py:180
+msgid "Required"
+msgstr "必需"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/forms.py:137
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/forms.py:219
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/forms.py:230
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/forms.py:309
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/forms.py:329
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/alias/list.html:22
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/domain/details.html:23
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/domain/list.html:23
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/relay/list.html:20
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/token/list.html:26
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/user/list.html:25
 msgid "Comment"
 msgstr "说明"
 
-#: mailu/ui/forms.py:65 mailu/ui/forms.py:80 mailu/ui/forms.py:87
-#: mailu/ui/forms.py:103 mailu/ui/forms.py:159 mailu/ui/forms.py:176
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/forms.py:138
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/forms.py:182
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/forms.py:213
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/forms.py:220
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/forms.py:234
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/forms.py:330
 msgid "Save"
 msgstr "保存"
 
-#: mailu/ui/forms.py:70
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/forms.py:198
+msgid "Enter valid AAGUID UUIDs, one per line."
+msgstr "请输入有效的 AAGUID UUID，每行一个。"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/forms.py:203
 msgid "Initial admin"
 msgstr "初始管理员"
 
-#: mailu/ui/forms.py:71
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/forms.py:204
 msgid "Admin password"
 msgstr "管理员密码"
 
-#: mailu/ui/forms.py:72 mailu/ui/forms.py:93 mailu/ui/forms.py:109
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/forms.py:205
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/forms.py:240
 msgid "Confirm password"
 msgstr "确认密码"
 
-#: mailu/ui/forms.py:75
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/forms.py:208
 msgid "Create"
 msgstr "创建"
 
-#: mailu/ui/forms.py:79
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/forms.py:212
 msgid "Alternative name"
 msgstr "替代域名"
 
-#: mailu/ui/forms.py:84
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/forms.py:217
 msgid "Relayed domain name"
 msgstr "中继域域名"
 
-#: mailu/ui/forms.py:85 mailu/ui/templates/relay/list.html:19
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/forms.py:218
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/relay/list.html:19
 msgid "Remote host"
 msgstr "远程主机"
 
-#: mailu/ui/forms.py:95 mailu/ui/templates/user/list.html:23
-#: mailu/ui/templates/user/signup_domain.html:17
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/forms.py:225
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/domain/list.html:22
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/user/list.html:24
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/user/signup_domain.html:17
 msgid "Quota"
 msgstr "配额"
 
-#: mailu/ui/forms.py:96
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/forms.py:226
 msgid "Allow IMAP access"
 msgstr "允许IMAP访问"
 
-#: mailu/ui/forms.py:97
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/forms.py:227
 msgid "Allow POP3 access"
 msgstr "允许POP3访问"
 
-#: mailu/ui/forms.py:98
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/forms.py:228
 msgid "Allow the user to spoof the sender (send email as anyone)"
 msgstr "允许用户仿冒发件人（以任何人发件）"
 
-#: mailu/ui/forms.py:99 mailu/ui/forms.py:117
-#: mailu/ui/templates/user/settings.html:15
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/forms.py:229
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/forms.py:249
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/user/settings.html:21
 msgid "Displayed name"
 msgstr "显示名称"
 
-#: mailu/ui/forms.py:101
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/forms.py:231
 msgid "Enabled"
 msgstr "启用"
 
-#: mailu/ui/forms.py:102
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/forms.py:232
 msgid "Force password change at next login"
 msgstr "强制下次登录时更改密码"
 
-#: mailu/ui/forms.py:107
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/forms.py:233
+msgid "Require passkey"
+msgstr "要求通行密钥"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/forms.py:238
 msgid "Email address"
 msgstr "邮件地址"
 
-#: mailu/ui/forms.py:118
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/forms.py:248
+msgid "Preferred webmail"
+msgstr "首选网页邮箱"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/forms.py:250
+msgid "OpenPGP public key"
+msgstr "OpenPGP 公钥"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/forms.py:251
+msgid "Publish OpenPGP key"
+msgstr "发布 OpenPGP 公钥"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/forms.py:252
 msgid "Enable spam filter"
 msgstr "启用垃圾邮件过滤"
 
-#: mailu/ui/forms.py:119
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/forms.py:253
 msgid "Enable marking spam mails as read"
 msgstr "启用标记垃圾邮件已读"
 
-#: mailu/ui/forms.py:120
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/forms.py:254
 msgid "Spam filter tolerance"
 msgstr "垃圾邮件过滤器阈值"
 
-#: mailu/ui/forms.py:121
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/forms.py:255
 msgid "Enable forwarding"
 msgstr "启用转发"
 
-#: mailu/ui/forms.py:122
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/forms.py:256
 msgid "Keep a copy of the emails"
 msgstr "保留电子邮件副本"
 
-#: mailu/ui/forms.py:123 mailu/ui/forms.py:174
-#: mailu/ui/templates/alias/list.html:21
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/forms.py:257
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/forms.py:328
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/alias/anonaliases.html:29
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/alias/list.html:21
 msgid "Destination"
 msgstr "目的地址"
 
-#: mailu/ui/forms.py:124
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/forms.py:258
 msgid "Save settings"
 msgstr "保存设置"
 
-#: mailu/ui/forms.py:129 mailu/ui/forms.py:136
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/forms.py:263
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/forms.py:270
 msgid "Password check"
 msgstr "检查密码"
 
-#: mailu/ui/forms.py:131 mailu/ui/forms.py:138 mailu/ui/templates/sidebar.html:25
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/forms.py:265
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/forms.py:272
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/sidebar.html:44
 msgid "Update password"
 msgstr "更新密码"
 
-#: mailu/ui/forms.py:141
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/forms.py:275
 msgid "Enable automatic reply"
 msgstr "启用自动回复"
 
-#: mailu/ui/forms.py:142
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/forms.py:276
 msgid "Reply subject"
 msgstr "回复主题"
 
-#: mailu/ui/forms.py:143
-msgid "Reply body"
-msgstr "回复正文"
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/forms.py:277
+msgid "Message"
+msgstr "正文内容"
 
-#: mailu/ui/forms.py:145
-msgid "Start of vacation"
-msgstr "假期开始"
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/forms.py:279
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/user/reply.html:15
+msgid "When to reply"
+msgstr "自动回复时间"
 
-#: mailu/ui/forms.py:146
-msgid "End of vacation"
-msgstr "假期结束"
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/forms.py:279
+msgid "On selected dates"
+msgstr "在指定日期内"
 
-#: mailu/ui/forms.py:147
-msgid "Update"
-msgstr "更新"
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/forms.py:279
+msgid "Until I turn it off"
+msgstr "直到手动关闭"
 
-#: mailu/ui/forms.py:152
-msgid "Your token (write it down, as it will never be displayed again)"
-msgstr "您的令牌（请记录，它只显示这一次）"
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/forms.py:280
+msgid "First day away"
+msgstr "开始日期"
 
-#: mailu/ui/forms.py:157 mailu/ui/templates/token/list.html:22
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/forms.py:281
+msgid "Last day away"
+msgstr "结束日期"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/forms.py:282
+msgid "Save automatic reply"
+msgstr "保存自动回复"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/forms.py:296
+msgid "Choose both the first and last day away."
+msgstr "请同时选择开始日期和结束日期。"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/forms.py:299
+msgid "The last day away must be on or after the first day."
+msgstr "结束日期必须晚于或等于开始日期。"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/forms.py:306
+msgid "Authentication token (shown once)"
+msgstr "认证令牌（仅显示一次）"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/forms.py:311
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/token/list.html:27
 msgid "Authorized IP"
 msgstr "授权IP"
 
-#: mailu/ui/forms.py:171
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/forms.py:313
+msgid "Create and activate token"
+msgstr "创建并激活令牌"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/forms.py:325
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/alias/anonaliases.html:27
 msgid "Alias"
 msgstr "别名"
 
-#: mailu/ui/forms.py:173
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/forms.py:327
 msgid "Use SQL LIKE Syntax (e.g. for catch-all aliases)"
 msgstr "使用SQL LIKE语法（例如，用于全部别名）"
 
-#: mailu/ui/forms.py:180
-msgid "Admin email"
-msgstr "管理员邮箱"
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/forms.py:334
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/forms.py:339
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/forms.py:344
+msgid "Accounts"
+msgstr "账户"
 
-#: mailu/ui/forms.py:181 mailu/ui/forms.py:186 mailu/ui/forms.py:201
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/forms.py:335
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/forms.py:340
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/forms.py:368
 msgid "Submit"
 msgstr "提交"
 
-#: mailu/ui/forms.py:185
-msgid "Manager email"
-msgstr "管理员邮箱"
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/forms.py:345
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/manager/access_create.html:18
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/manager/access_list.html:12
+msgid "Grant access"
+msgstr "授予权限"
 
-#: mailu/ui/forms.py:190
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/forms.py:349
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/alias/anonaliases.html:28
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/user/signup_domain.html:15
+msgid "Domain"
+msgstr "域名"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/forms.py:350
+msgid "Hostname (optional)"
+msgstr "主机名（可选）"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/forms.py:351
+msgid "Note (optional)"
+msgstr "备注（可选）"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/forms.py:352
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/alias/anonaliases.html:13
+msgid "Generate alias"
+msgstr "生成匿名别名"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/forms.py:356
 msgid "Protocol"
 msgstr "协议"
 
-#: mailu/ui/forms.py:193
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/forms.py:359
 msgid "Hostname or IP"
 msgstr "主机名或IP"
 
-#: mailu/ui/forms.py:194 mailu/ui/templates/client.html:20
-#: mailu/ui/templates/client.html:45
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/forms.py:360
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/client.html:24
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/client.html:49
 msgid "TCP port"
 msgstr "TCP端口"
 
-#: mailu/ui/forms.py:195
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/forms.py:361
 msgid "Enable TLS"
 msgstr "启用TLS"
 
-#: mailu/ui/forms.py:196 mailu/ui/templates/client.html:28
-#: mailu/ui/templates/client.html:53 mailu/ui/templates/fetch/list.html:21
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/forms.py:362
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/client.html:32
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/client.html:57
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/client.html:78
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/fetch/list.html:21
 msgid "Username"
 msgstr "用户名"
 
-#: mailu/ui/forms.py:198
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/forms.py:364
 msgid "Keep emails on the server"
 msgstr "在服务器上保留邮件"
 
-#: mailu/ui/forms.py:199
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/forms.py:365
 msgid "Rescan emails locally"
 msgstr "本地重扫描邮件"
 
-#: mailu/ui/forms.py:200
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/forms.py:366
 msgid "Keep original metadata"
 msgstr "保留原始元数据"
 
-#: mailu/ui/forms.py:201
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/forms.py:367
 msgid "Folders to fetch on the server"
 msgstr "服务器收取文件夹"
 
-#: mailu/ui/forms.py:205
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/forms.py:372
 msgid "Announcement subject"
 msgstr "公告主题"
 
-#: mailu/ui/forms.py:207
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/forms.py:374
 msgid "Announcement body"
 msgstr "公告正文"
 
-#: mailu/ui/forms.py:209
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/forms.py:376
 msgid "Send"
 msgstr "发送"
 
-#: mailu/ui/templates/announcement.html:4
-msgid "Public announcement"
-msgstr "公开公告"
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/forms.py:380
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/update.html:89
+msgid "Check now"
+msgstr "立即检查更新"
 
-#: mailu/ui/templates/antispam.html:4 mailu/ui/templates/sidebar.html:80
-#: mailu/ui/templates/user/settings.html:19
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/user_picker.py:37
+msgid "Already has access"
+msgstr "已有访问权限"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/user_picker.py:69
+msgid "Search by email or name; select one or more accounts"
+msgstr "按邮箱或名称搜索，可选择一个或多个账户"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/user_picker.py:70
+msgid "No matching accounts"
+msgstr "未找到匹配的账户"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/alias/create.html:21
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/user_picker.py:71
+msgid "Searching…"
+msgstr "正在搜索…"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/user_picker.py:72
+msgid "Could not load accounts. Try searching again."
+msgstr "无法加载账户列表，请重新搜索。"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/user_picker.py:73
+msgid "More than 50 matches. Keep typing to narrow the search."
+msgstr "匹配结果超过 50 项，请继续输入以缩小范围。"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/user_picker.py:74
+msgid "_COUNT_ accounts selected"
+msgstr "已选择 _COUNT_ 个账户"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/user_picker.py:84
+msgid "Some selected accounts are unavailable or outside your permissions."
+msgstr "部分所选账户不可用或超出你的权限范围。"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/announcement.html:2
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/sidebar.html:116
+msgid "Announcement"
+msgstr "公告"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/announcement.html:3
+msgid "Send an email to all mailboxes"
+msgstr "向所有邮箱发送公告邮件"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/announcement.html:5
+msgid "Delivery failed for these mailboxes. Preview again to retry only these recipients."
+msgstr "以下邮箱投递失败，请重新预览以仅重试这些收件人。"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/announcement.html:11
+msgid "Review announcement"
+msgstr "确认公告内容"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/announcement.html:11
+msgid "Compose announcement"
+msgstr "撰写公告"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/announcement.html:13
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/quarantine/detail.html:7
+msgid "From"
+msgstr "发件人"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/announcement.html:14
+msgid "To"
+msgstr "收件人"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/announcement.html:14
+msgid "Failed deliveries only"
+msgstr "仅投递失败的收件人"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/announcement.html:14
+msgid "All mailboxes"
+msgstr "所有邮箱"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/announcement.html:14
+msgid "recipients"
+msgstr "位收件人"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/announcement.html:18
+msgid "Plain-text version"
+msgstr "纯文本版本"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/announcement.html:22
+msgid "Confirm to send this message to the recipients shown above."
+msgstr "请确认向上述收件人发送此公告邮件。"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/announcement.html:26
+msgid "Send a test copy to yourself to check how the message appears in your mail client."
+msgstr "可先向自己发送一封测试邮件，检查在邮件客户端中的显示效果。"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/announcement.html:31
+msgid "Send announcement"
+msgstr "发送公告"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/announcement.html:32
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/user/reply.html:39
+msgid "Back to editing"
+msgstr "返回编辑"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/announcement.html:34
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/user/reply.html:34
+msgid "Preview"
+msgstr "预览"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/announcement.html:35
+msgid "Send me a test email"
+msgstr "向我发送测试邮件"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/antispam.html:4
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/sidebar.html:134
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/user/settings.html:41
 msgid "Antispam"
 msgstr "反垃圾邮件"
 
-#: mailu/ui/templates/antispam.html:8
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/antispam.html:8
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/antispam.html:12
 msgid "RSPAMD status page"
 msgstr "RSPAMD状态页"
 
-#: mailu/ui/templates/client.html:8
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/base.html:8
+msgid "Admin page for"
+msgstr "管理页 -"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/base.html:21
+msgid "toggle sidebar"
+msgstr "切换侧边栏"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/base.html:76
+msgid "You are managing another account:"
+msgstr "你当前正在管理其他账户："
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/base.html:83
+msgid "Built with"
+msgstr "基于"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/base.html:88
+msgid "Upstream"
+msgstr "上游仓库"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/client.html:8
 msgid "configure your email client"
 msgstr "设置邮件客户端"
 
-#: mailu/ui/templates/client.html:13
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/client.html:13
+msgid "Create a separate authentication token for each email app or device. Enter the token in the app's password field for both incoming (IMAP) and outgoing (SMTP) mail, and let the app remember it."
+msgstr "建议为每个邮件客户端或设备创建独立的认证令牌。在客户端的收件（IMAP）和发件（SMTP）密码栏中填写该令牌并勾选记住密码。"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/client.html:14
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/token/create.html:4
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/user/settings.html:15
+msgid "Create an authentication token"
+msgstr "创建一个认证令牌"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/client.html:15
+msgid "Download Thunderbird OAuth2 add-on (.xpi)"
+msgstr "下载 Thunderbird OAuth2 扩展 (.xpi)"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/client.html:17
 msgid "Incoming mail"
 msgstr "接收邮件"
 
-#: mailu/ui/templates/client.html:16 mailu/ui/templates/client.html:41
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/client.html:20
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/client.html:45
 msgid "Mail protocol"
 msgstr "邮件协议"
 
-#: mailu/ui/templates/client.html:24 mailu/ui/templates/client.html:49
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/client.html:28
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/client.html:53
 msgid "Server name"
 msgstr "服务器名称"
 
-#: mailu/ui/templates/client.html:38
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/client.html:36
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/client.html:61
+msgid "Authentication token"
+msgstr "认证令牌"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/client.html:42
 msgid "Outgoing mail"
 msgstr "发送邮件"
 
-#: mailu/ui/templates/confirm.html:4
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/client.html:67
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/sidebar.html:167
+msgid "Contacts and calendars"
+msgstr "通讯录与日历"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/client.html:70
+msgid "Protocols"
+msgstr "协议"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/client.html:74
+msgid "Server URL"
+msgstr "服务器地址"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/client.html:83
+msgid "Use an authentication token for this device."
+msgstr "请为此设备使用认证令牌。"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/client.html:87
+msgid "Manage contacts and calendars"
+msgstr "管理通讯录与日历"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/client.html:90
+msgid "If you use an Apple device,"
+msgstr "如果你使用 Apple 设备，"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/client.html:91
+msgid "click here to auto-configure it."
+msgstr "点击此处下载自动配置描述文件。"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/confirm.html:4
 msgid "Confirm action"
 msgstr "确认操作"
 
-#: mailu/ui/templates/confirm.html:13
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/confirm.html:13
 #, python-format
 msgid "You are about to %(action)s. Please confirm your action."
 msgstr "即将%(action)s，请确认您的操作。"
 
-#: mailu/ui/templates/docker-error.html:4
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/docker-error.html:4
 msgid "Docker error"
 msgstr "Docker错误"
 
-#: mailu/ui/templates/docker-error.html:12
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/docker-error.html:12
 msgid "An error occurred while talking to the Docker server."
 msgstr "Docker服务器通信出错"
 
-#: mailu/ui/templates/macros.html:129
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/macros.html:20
+msgid "Appearance"
+msgstr "外观主题"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/macros.html:24
+msgid "Light"
+msgstr "浅色"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/macros.html:25
+msgid "Dark"
+msgstr "深色"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/macros.html:26
+msgid "System"
+msgstr "跟随系统"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/macros.html:98
+msgid "Quota unit"
+msgstr "配额单位"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/macros.html:106
+msgid "Quota amount; enter 0 for unlimited"
+msgstr "配额数值，填 0 表示不限制"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/macros.html:110
+msgid "0 means unlimited."
+msgstr "0 表示不限制。"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/macros.html:157
+msgid "Search"
+msgstr "搜索:"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/macros.html:158
+msgid "Show _MENU_ entries"
+msgstr "显示 _MENU_ 条记录"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/macros.html:159
+msgid "No matching records found"
+msgstr "没有找到匹配的记录"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/macros.html:160
+msgid "No records yet"
+msgstr "暂无记录"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/macros.html:161
+msgid "Clear search"
+msgstr "清除搜索"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/macros.html:162
+msgid "_START_–_END_ of _TOTAL_ records"
+msgstr "第 _START_–_END_ 条，共 _TOTAL_ 条"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/macros.html:163
+msgid "Previous"
+msgstr "上页"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/macros.html:164
+msgid "Next"
+msgstr "下页"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/macros.html:187
 msgid "copy to clipboard"
 msgstr "复制到剪贴板"
 
-#: mailu/ui/templates/sidebar.html:15
-msgid "My account"
-msgstr "我的账户"
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/oauth2_tokens.html:4
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/sidebar.html:77
+msgid "Authorized mail apps"
+msgstr "已授权的邮件应用"
 
-#: mailu/ui/templates/sidebar.html:19 mailu/ui/templates/user/list.html:36
-msgid "Settings"
-msgstr "设置"
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/oauth2_tokens.html:9
+msgid "These OAuth sessions let mail apps connect without storing an app token. Revoke a session if you no longer use that device. Your existing authentication tokens are managed separately."
+msgstr "这些 OAuth 会话允许邮件应用无需保存专用应用令牌即可连接。如不再使用某台设备，请撤销对应会话。原有认证令牌仍单独管理。"
 
-#: mailu/ui/templates/sidebar.html:31 mailu/ui/templates/user/list.html:37
-msgid "Auto-reply"
-msgstr "自动回复"
-
-#: mailu/ui/templates/fetch/list.html:4 mailu/ui/templates/sidebar.html:39
-#: mailu/ui/templates/user/list.html:39
-msgid "Fetched accounts"
-msgstr "代收账户"
-
-#: mailu/ui/templates/sidebar.html:43 mailu/ui/templates/token/list.html:4
-msgid "Authentication tokens"
-msgstr "认证令牌"
-
-#: mailu/ui/templates/sidebar.html:56
-msgid "Administration"
-msgstr "管理"
-
-#: mailu/ui/templates/sidebar.html:62
-msgid "Announcement"
-msgstr "公告"
-
-#: mailu/ui/templates/sidebar.html:68
-msgid "Administrators"
-msgstr "管理员"
-
-#: mailu/ui/templates/sidebar.html:74
-msgid "Relayed domains"
-msgstr "中继域"
-
-#: mailu/ui/templates/sidebar.html:88
-msgid "Mail domains"
-msgstr "邮件域"
-
-#: mailu/ui/templates/sidebar.html:99
-msgid "Webmail"
-msgstr "网页邮箱"
-
-#: mailu/ui/templates/sidebar.html:135
-msgid "Sign out"
-msgstr "登出"
-
-#: mailu/ui/templates/working.html:4
-msgid "We are still working on this feature!"
-msgstr "该功能开发中……"
-
-#: mailu/ui/templates/admin/create.html:4
-msgid "Add a global administrator"
-msgstr "添加全局管理员"
-
-#: mailu/ui/templates/admin/list.html:4
-msgid "Global administrators"
-msgstr "全局管理员"
-
-#: mailu/ui/templates/admin/list.html:9
-msgid "Add administrator"
-msgstr "添加管理员"
-
-#: mailu/ui/templates/admin/list.html:17 mailu/ui/templates/alias/list.html:19
-#: mailu/ui/templates/alternative/list.html:19
-#: mailu/ui/templates/domain/list.html:17 mailu/ui/templates/fetch/list.html:19
-#: mailu/ui/templates/manager/list.html:19
-#: mailu/ui/templates/relay/list.html:17 mailu/ui/templates/token/list.html:19
-#: mailu/ui/templates/user/list.html:19
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/admin/list.html:17
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/alias/anonaliases.html:26
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/alias/list.html:19
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/alternative/list.html:19
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/domain/list.html:17
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/fetch/list.html:19
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/manager/access_list.html:19
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/manager/list.html:19
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/oauth2_tokens.html:14
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/quarantine/list.html:18
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/relay/list.html:17
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/token/list.html:24
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/user/list.html:19
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/user/passkeys.html:21
 msgid "Actions"
 msgstr "操作"
 
-#: mailu/ui/templates/admin/list.html:18 mailu/ui/templates/alias/list.html:20
-#: mailu/ui/templates/manager/list.html:20 mailu/ui/templates/user/list.html:21
-msgid "Email"
-msgstr "电子邮件"
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/oauth2_tokens.html:15
+msgid "Mail app"
+msgstr "邮件应用"
 
-#: mailu/ui/templates/admin/list.html:25 mailu/ui/templates/alias/list.html:32
-#: mailu/ui/templates/alternative/list.html:29
-#: mailu/ui/templates/domain/list.html:34 mailu/ui/templates/fetch/list.html:36
-#: mailu/ui/templates/manager/list.html:27
-#: mailu/ui/templates/relay/list.html:30 mailu/ui/templates/token/list.html:31
-#: mailu/ui/templates/user/list.html:34
-msgid "Delete"
-msgstr "删除"
-
-#: mailu/ui/templates/alias/create.html:4
-msgid "Create alias"
-msgstr "创建别名"
-
-#: mailu/ui/templates/alias/edit.html:4
-msgid "Edit alias"
-msgstr "编辑别名"
-
-#: mailu/ui/templates/alias/list.html:4
-msgid "Alias list"
-msgstr "别名列表"
-
-#: mailu/ui/templates/alias/list.html:12
-msgid "Add alias"
-msgstr "添加别名"
-
-#: mailu/ui/templates/alias/list.html:23
-#: mailu/ui/templates/alternative/list.html:21
-#: mailu/ui/templates/domain/list.html:23 mailu/ui/templates/fetch/list.html:27
-#: mailu/ui/templates/relay/list.html:21 mailu/ui/templates/token/list.html:23
-#: mailu/ui/templates/user/list.html:25
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/alias/anonaliases.html:32
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/alias/list.html:23
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/alternative/list.html:21
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/domain/details.html:24
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/domain/details.html:75
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/domain/list.html:26
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/fetch/list.html:27
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/oauth2_tokens.html:16
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/relay/list.html:21
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/token/list.html:28
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/user/list.html:26
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/user/passkeys.html:24
 msgid "Created"
 msgstr "已创建"
 
-#: mailu/ui/templates/alias/list.html:24
-#: mailu/ui/templates/alternative/list.html:22
-#: mailu/ui/templates/domain/list.html:24 mailu/ui/templates/fetch/list.html:28
-#: mailu/ui/templates/relay/list.html:22 mailu/ui/templates/token/list.html:24
-#: mailu/ui/templates/user/list.html:26
-msgid "Last edit"
-msgstr "上次编辑"
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/oauth2_tokens.html:17
+msgid "Last re-authentication"
+msgstr "上次重新认证"
 
-#: mailu/ui/templates/alias/list.html:31 mailu/ui/templates/domain/list.html:33
-#: mailu/ui/templates/fetch/list.html:35 mailu/ui/templates/relay/list.html:29
-#: mailu/ui/templates/user/list.html:33
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/oauth2_tokens.html:18
+msgid "Last token rotation"
+msgstr "上次令牌轮换"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/oauth2_tokens.html:19
+msgid "Permissions"
+msgstr "权限"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/oauth2_tokens.html:26
+msgid "Force re-authentication"
+msgstr "强制重新认证"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/manager/access_list.html:27
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/oauth2_tokens.html:27
+msgid "Revoke"
+msgstr "撤销"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/oauth2_tokens.html:31
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/user/passkeys.html:46
+msgid "Never"
+msgstr "从未"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/sidebar.html:27
+msgid "My account"
+msgstr "我的账户"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/sidebar.html:31
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/user/list.html:37
+msgid "Settings"
+msgstr "设置"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/quarantine/list.html:2
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/sidebar.html:37
+msgid "Quarantine"
+msgstr "邮件隔离区"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/sidebar.html:51
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/user/list.html:38
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/user/list.html:49
+msgid "Manage passkeys"
+msgstr "通行密钥管理"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/sidebar.html:57
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/user/list.html:41
+msgid "Auto-reply"
+msgstr "自动回复"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/fetch/list.html:4
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/sidebar.html:64
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/user/list.html:43
+msgid "Fetched accounts"
+msgstr "代收账户"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/sidebar.html:71
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/token/list.html:4
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/user/list.html:40
+msgid "Authentication tokens"
+msgstr "认证令牌"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/alias/anonaliases.html:4
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/sidebar.html:83
+msgid "Anonymous Aliases"
+msgstr "匿名别名"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/sidebar.html:96
+msgid "Administration"
+msgstr "管理"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/sidebar.html:102
+msgid "Mail domains"
+msgstr "邮件域"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/sidebar.html:108
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/spam_settings.html:4
+msgid "Spam settings"
+msgstr "反垃圾设置"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/sidebar.html:122
+msgid "Administrators"
+msgstr "管理员"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/sidebar.html:128
+msgid "Relayed domains"
+msgstr "中继域"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/sidebar.html:140
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/update.html:4
+msgid "Version and updates"
+msgstr "版本与更新"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/spam_settings.html:5
+msgid "Shared Rspamd maps"
+msgstr "共享 Rspamd 规则映射"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/spam_settings.html:11
+msgid "These settings apply to every domain. Enter one map value per line; blank lines and lines starting with # are ignored. Updates are picked up by Rspamd maps without restarting the service."
+msgstr "以下设置对所有域名生效。每行填写一条规则，空行和以 # 开头的注释行会被忽略。保存后 Rspamd 会自动热加载，无需重启服务。"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/spam_settings.html:13
+msgid "Trusted ARC signers"
+msgstr "受信任的 ARC 签名方"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/spam_settings.html:14
+msgid "ARC signatures from these domains may be trusted when evaluating forwarded mail."
+msgstr "评估转发邮件时，将信任来自这些域名的 ARC 签名。"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/spam_settings.html:18
+msgid "Greylist allowlists"
+msgstr "灰名单放行列表"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/spam_settings.html:19
+msgid "The built-in IP and domain feeds remain enabled. Add local IPs or CIDRs and domains below. The configured greylist whitelist domain file is also kept in the map sources."
+msgstr "内置 IP 与域名源保持启用。你可以在下方补充本地 IP、CIDR 或域名，已配置的灰名单白名单文件也会一并保留。"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/spam_settings.html:26
+msgid "Local URL and sender rules"
+msgstr "本地 URL 与发件人规则"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/spam_settings.html:27
+msgid "URL entries are regular expressions in Rspamd map format, such as /example\\\\.invalid/i. Sender allowlist and denylist entries are domains."
+msgstr "URL 规则采用 Rspamd 映射正则格式（如 /example\\\\.invalid/i）；发件人白名单与黑名单填写域名。"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/spam_settings.html:35
+msgid "URL redirectors"
+msgstr "URL 重定向服务"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/spam_settings.html:36
+msgid "The upstream Rspamd redirector list remains enabled; add local redirector hostnames here."
+msgstr "上游 Rspamd 重定向列表保持启用；可在此补充本地重定向主机名。"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/spam_settings.html:40
+msgid "Quarantine email summaries"
+msgstr "隔离邮件摘要通知"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/spam_settings.html:41
+msgid "Send each mailbox a summary of messages addressed to it. Items are linked directly to that mailbox's quarantine view. The Admin job checks hourly and sends summaries when their selected interval is due."
+msgstr "向各邮箱定时发送被隔离邮件的摘要通知，每条记录可直接跳转至对应邮箱的隔离视图。管理后台每小时检查一次并按设定周期发送。"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/spam_settings.html:60
+msgid "Available placeholders: mailbox, period, quarantine_url, and quarantine_table. Include quarantine_table exactly once. HTML is sanitized before sending."
+msgstr "可用占位符：mailbox、period、quarantine_url 和 quarantine_table（quarantine_table 必须且仅能出现一次）。发送前会对 HTML 做安全清洗。"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/update.html:8
+msgid "Mailu LD update channel"
+msgstr "Mailu LD 更新渠道"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/update.html:16
+msgid "Update status"
+msgstr "更新状态"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/update.html:22
+msgid "Current version"
+msgstr "当前版本"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/update.html:26
+msgid "Update channel"
+msgstr "更新渠道"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/alias/anonaliases.html:33
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/fetch/list.html:26
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/update.html:34
+msgid "Status"
+msgstr "状态"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/update.html:37
+msgid "Up to date"
+msgstr "已是最新"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/update.html:39
+msgid "Update available"
+msgstr "发现新版本"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/alias/anonaliases.html:58
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/update.html:41
+msgid "Disabled"
+msgstr "已禁用"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/update.html:43
+msgid "Check failed"
+msgstr "检查失败"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/update.html:49
+msgid "Latest release"
+msgstr "最新发行版"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/update.html:60
+msgid "Release title"
+msgstr "发行标题"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/update.html:66
+msgid "Release notes"
+msgstr "发行说明"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/update.html:72
+msgid "Last checked"
+msgstr "上次检查时间"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/update.html:78
+msgid "Error details"
+msgstr "错误详情"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/update.html:92
+msgid "View releases"
+msgstr "查看发行页"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/working.html:4
+msgid "We are still working on this feature!"
+msgstr "该功能开发中……"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/admin/create.html:4
+msgid "Add a global administrator"
+msgstr "添加全局管理员"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/admin/create.html:11
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/manager/create.html:15
+msgid "Search for accounts by email or display name. Select several accounts to add them together."
+msgstr "按邮箱或显示名搜索账户，可多选后批量添加。"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/admin/list.html:4
+msgid "Global administrators"
+msgstr "全局管理员"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/admin/list.html:9
+msgid "Add administrator"
+msgstr "添加管理员"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/admin/list.html:18
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/alias/list.html:20
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/manager/list.html:20
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/user/list.html:21
+msgid "Email"
+msgstr "电子邮件"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/admin/list.html:25
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/alias/list.html:31
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/domain/list.html:35
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/fetch/list.html:35
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/manager/list.html:27
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/relay/list.html:29
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/user/list.html:34
 msgid "Edit"
 msgstr "编辑"
 
-#: mailu/ui/templates/alternative/create.html:4
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/admin/list.html:26
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/alias/anonaliases.html:46
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/alias/list.html:32
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/alternative/list.html:29
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/domain/details.html:90
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/domain/list.html:37
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/fetch/list.html:36
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/manager/list.html:28
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/quarantine/list.html:40
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/relay/list.html:30
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/token/list.html:36
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/user/passkeys.html:41
+msgid "Delete"
+msgstr "删除"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/alias/anonaliases.html:8
+msgid "Anonymous Email Service (Anonymous Aliases)"
+msgstr "匿名邮箱服务（匿名别名）"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/alias/anonaliases.html:20
+msgid "You do not have access to any domains for creating anonymous aliases. Please contact your administrator to grant you access."
+msgstr "你当前没有权限在任何域名下创建匿名别名，请联系管理员授权。"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/alias/anonaliases.html:30
+msgid "Note"
+msgstr "备注"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/alias/anonaliases.html:31
+msgid "Hostname"
+msgstr "主机名"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/alias/anonaliases.html:41
+msgid "Enable"
+msgstr "启用"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/alias/anonaliases.html:43
+msgid "Disable"
+msgstr "禁用"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/alias/anonaliases.html:45
+msgid "Copy"
+msgstr "复制"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/alias/anonaliases.html:56
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/views/users.py:291
+msgid "Active"
+msgstr "已激活"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/alias/anonaliases_create.html:4
+msgid "Generate Anonymous Alias"
+msgstr "生成匿名别名"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/alias/create.html:4
+msgid "Create alias"
+msgstr "创建别名"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/alias/create.html:18
+msgid "When enabled, % matches zero or more characters and _ matches exactly one character in the alias."
+msgstr "启用后，别名中的 % 可匹配任意长度字符，_ 可匹配单个字符。"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/alias/create.html:19
+msgid "For example, sales% matches sales and sales-team. Use % alone for a catch-all alias."
+msgstr "例如：sales% 可匹配 sales 和 sales-team；单独使用 % 可作为兜底（catch-all）别名。"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/alias/create.html:21
+msgid "Search managed addresses or enter an external email"
+msgstr "搜索托管邮箱地址或输入外部邮箱"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/alias/create.html:21
+msgid "No matching addresses"
+msgstr "未找到匹配的地址"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/alias/create.html:21
+msgid "Could not load addresses. Try searching again."
+msgstr "无法加载地址列表，请重新搜索。"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/alias/create.html:21
+msgid "More than 50 addresses. Keep typing to narrow the search."
+msgstr "匹配地址超过 50 个，请继续输入以缩小范围。"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/alias/create.html:21
+msgid "_COUNT_ destinations selected"
+msgstr "已选择 _COUNT_ 个目标地址"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/alias/edit.html:4
+msgid "Edit alias"
+msgstr "编辑别名"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/alias/list.html:4
+msgid "Alias list"
+msgstr "别名列表"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/alias/list.html:12
+msgid "Add alias"
+msgstr "添加别名"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/alias/list.html:24
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/alternative/list.html:22
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/domain/details.html:25
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/domain/list.html:27
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/fetch/list.html:28
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/relay/list.html:22
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/token/list.html:29
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/user/list.html:27
+msgid "Last edit"
+msgstr "上次编辑"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/alias/list.html:29
+msgid "Anonymous Alias"
+msgstr "匿名别名"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/alternative/create.html:4
 msgid "Create alternative domain"
 msgstr "创建替代域"
 
-#: mailu/ui/templates/alternative/list.html:4
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/alternative/list.html:4
 msgid "Alternative domain list"
 msgstr "替代域列表"
 
-#: mailu/ui/templates/alternative/list.html:12
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/alternative/list.html:12
 msgid "Add alternative"
 msgstr "添加替代域"
 
-#: mailu/ui/templates/alternative/list.html:20
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/alternative/list.html:20
 msgid "Name"
 msgstr "名称"
 
-#: mailu/ui/templates/domain/create.html:4
-#: mailu/ui/templates/domain/list.html:9
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/domain/create.html:4
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/domain/list.html:9
 msgid "New domain"
 msgstr "新域"
 
-#: mailu/ui/templates/domain/details.html:4
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/domain/create.html:25
+#, python-format
+msgid "Current mailbox usage: %(usage)s. The domain limit is checked when incoming SMTP recipients are accepted and may be exceeded by concurrent deliveries."
+msgstr "当前邮箱已用空间：%(usage)s。域名配额在 SMTP 接收收件人时校验，并发投递时可能略微超出。"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/domain/create.html:31
+msgid "Passkey policy"
+msgstr "通行密钥策略"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/domain/create.html:32
+msgid "These settings apply to passkeys for users in this domain."
+msgstr "以下设置适用于本域名下所有用户的通行密钥。"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/domain/create.html:37
+msgid "Users without a passkey must enroll one after signing in. New users will also be required to enroll."
+msgstr "未配置通行密钥的用户在登录后必须绑定一个，新创建的用户同样需要绑定。"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/domain/create.html:42
+msgid "When disabled, the AAGUID list does not restrict passkey enrollment or sign-in."
+msgstr "关闭时，AAGUID 列表不会限制通行密钥的注册与登录。"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/domain/create.html:84
+msgid "User presence is always required by WebAuthn. Signature-counter enforcement rejects authenticators that do not provide a strictly increasing counter. Attestation requests a statement from the authenticator; it does not by itself establish manufacturer trust."
+msgstr "WebAuthn 始终要求确认用户操作。启用签名计数器校验将拒绝未提供严格递增计数器的认证器。证明声明仅向认证器请求声明，本身不代表自动信任厂商。"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/domain/create.html:103
+msgid "Save domain settings"
+msgstr "保存域名设置"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/domain/create.html:103
+msgid "Save passkey policy"
+msgstr "保存通行密钥策略"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/domain/create.html:103
+msgid "Create domain"
+msgstr "创建域名"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/domain/details.html:4
 msgid "Domain details"
 msgstr "域详细信息"
 
-#: mailu/ui/templates/domain/details.html:15
-msgid "Regenerate keys"
-msgstr "重新生成秘钥"
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/domain/details.html:13
+msgid "Download zonefile"
+msgstr "下载 DNS 区域文件"
 
-#: mailu/ui/templates/domain/details.html:17
-msgid "Generate keys"
-msgstr "生成秘钥"
-
-#: mailu/ui/templates/domain/details.html:30
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/domain/details.html:27
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/domain/details.html:120
 msgid "DNS MX entry"
 msgstr "DNS MX条目"
 
-#: mailu/ui/templates/domain/details.html:34
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/domain/details.html:31
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/domain/details.html:124
 msgid "DNS SPF entries"
 msgstr "DNS SPF条目"
 
-#: mailu/ui/templates/domain/details.html:40
-msgid "DKIM public key"
-msgstr "DKIM公钥"
-
-#: mailu/ui/templates/domain/details.html:40
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/domain/details.html:37
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/domain/details.html:130
 msgid "DNS DKIM entry"
 msgstr "DNS DKIM条目"
 
-#: mailu/ui/templates/domain/details.html:44
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/domain/details.html:41
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/domain/details.html:134
 msgid "DNS DMARC entry"
 msgstr "DNS DMARC条目"
 
-#: mailu/ui/templates/domain/details.html:54
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/domain/details.html:52
 msgid "DNS TLSA entry"
 msgstr "DNS TLSA条目"
 
-#: mailu/ui/templates/domain/details.html:59
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/domain/details.html:57
 msgid "DNS client auto-configuration entries"
 msgstr "DNS客户端自动设置条目"
 
-#: mailu/ui/templates/domain/edit.html:4
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/domain/details.html:65
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/domain/list.html:25
+msgid "Anonymous Email Service"
+msgstr "匿名邮箱服务"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/domain/details.html:66
+msgid "enabled"
+msgstr "已启用"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/domain/details.html:66
+msgid "disabled"
+msgstr "已禁用"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/domain/details.html:73
+msgid "DKIM keys"
+msgstr "DKIM 密钥"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/domain/details.html:75
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/domain/details.html:86
+msgid "Signing"
+msgstr "签名中"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/domain/details.html:75
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/domain/details.html:88
+msgid "Retired"
+msgstr "已退役"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/domain/details.html:75
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/domain/details.html:84
+msgid "Staged"
+msgstr "预备中"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/domain/details.html:81
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/domain/details.html:82
+msgid "DKIM status"
+msgstr "DKIM 状态"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/domain/details.html:101
+msgid "DKIM key management"
+msgstr "DKIM 密钥管理"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/domain/details.html:103
+msgid "Stage DKIM RSA key"
+msgstr "预备 DKIM RSA 密钥"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/domain/details.html:104
+msgid "Stage DKIM Ed25519 key"
+msgstr "预备 DKIM Ed25519 密钥"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/domain/details.html:116
+msgid "Alternative Domain name"
+msgstr "替代域名"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/domain/edit.html:4
 msgid "Edit domain"
 msgstr "编辑域"
 
-#: mailu/ui/templates/domain/list.html:4
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/domain/list.html:4
 msgid "Domain list"
 msgstr "域列表"
 
-#: mailu/ui/templates/domain/list.html:18
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/domain/list.html:18
 msgid "Manage"
 msgstr "管理"
 
-#: mailu/ui/templates/domain/list.html:20
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/domain/list.html:20
 msgid "Mailbox count"
 msgstr "邮箱数量"
 
-#: mailu/ui/templates/domain/list.html:21
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/domain/list.html:21
 msgid "Alias count"
 msgstr "别名数量"
 
-#: mailu/ui/templates/domain/list.html:33
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/domain/list.html:34
 msgid "Details"
 msgstr "详细信息"
 
-#: mailu/ui/templates/domain/list.html:40
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/domain/list.html:41
 msgid "Users"
 msgstr "用户"
 
-#: mailu/ui/templates/domain/list.html:41
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/domain/list.html:42
 msgid "Aliases"
 msgstr "别名"
 
-#: mailu/ui/templates/domain/list.html:42
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/domain/list.html:43
 msgid "Managers"
 msgstr "管理员"
 
-#: mailu/ui/templates/domain/list.html:44
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/domain/list.html:44
+msgid "Anonalias Access"
+msgstr "匿名别名权限"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/domain/list.html:46
 msgid "Alternatives"
 msgstr "替代域"
 
-#: mailu/ui/templates/domain/signup.html:13
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/domain/list.html:54
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/domain/list.html:55
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/fetch/list.html:40
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/fetch/list.html:41
+msgid "yes"
+msgstr "是"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/domain/list.html:54
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/domain/list.html:55
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/fetch/list.html:40
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/fetch/list.html:41
+msgid "no"
+msgstr "否"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/domain/signup.html:12
 msgid ""
 "In order to register a new domain, you must first setup the\n"
 "    domain zone so that the domain <code>MX</code> points to this server"
 msgstr "在注册一个新的域名前，您必须先为该域名设置 <code>MX</code> 记录，并使其指向本服务器"
 
-#: mailu/ui/templates/domain/signup.html:18
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/domain/signup.html:17
 msgid ""
 "If you do not know how to setup an <code>MX</code> record for your DNS zone,\n"
 "    please contact your DNS provider or administrator. Also, please wait a\n"
 "    couple minutes after the <code>MX</code> is set so the local server cache\n"
 "    expires."
-msgstr ""
-"如果您不知道如何为域名设置 <code>MX</code> 记录，请联系你的DNS提供商或者系统管理员。"
-"在设置完成 <code>MX</code> 记录后，请等待本地域名服务器的缓存过期。"
+msgstr "如果您不知道如何为域名设置 <code>MX</code> 记录，请联系你的DNS提供商或者系统管理员。在设置完成 <code>MX</code> 记录后，请等待本地域名服务器的缓存过期。"
 
-#: mailu/ui/templates/fetch/create.html:4
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/fetch/create.html:4
 msgid "Add a fetched account"
 msgstr "添加一个代收账户"
 
-#: mailu/ui/templates/fetch/edit.html:4
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/fetch/edit.html:4
 msgid "Update a fetched account"
 msgstr "更新代收账户"
 
-#: mailu/ui/templates/fetch/list.html:12
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/fetch/list.html:12
 msgid "Add an account"
 msgstr "添加一个账户"
 
-#: mailu/ui/templates/fetch/list.html:20
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/fetch/list.html:20
 msgid "Endpoint"
 msgstr "端点"
 
-#: mailu/ui/templates/fetch/list.html:22
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/fetch/list.html:22
 msgid "Keep emails"
 msgstr "保留邮件"
 
-#: mailu/ui/templates/fetch/list.html:23
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/fetch/list.html:23
 msgid "Rescan emails"
 msgstr "重扫描邮件"
 
-#: mailu/ui/templates/fetch/list.html:24
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/fetch/list.html:24
 msgid "Folders"
 msgstr "文件夹"
 
-#: mailu/ui/templates/fetch/list.html:25
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/fetch/list.html:25
 msgid "Last check"
 msgstr "上次检查"
 
-#: mailu/ui/templates/fetch/list.html:26
-msgid "Status"
-msgstr "状态"
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/manager/access_create.html:4
+msgid "Grant Anonymous Email Access"
+msgstr "授予匿名邮箱权限"
 
-#: mailu/ui/templates/fetch/list.html:40
-msgid "yes"
-msgstr "是"
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/manager/access_create.html:12
+msgid "Back to list"
+msgstr "返回列表"
 
-#: mailu/ui/templates/fetch/list.html:40
-msgid "no"
-msgstr "否"
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/manager/access_create.html:21
+msgid "Search for accounts by email or display name. Select several accounts to grant access together."
+msgstr "按邮箱或显示名搜索账户，可多选后批量授权。"
 
-#: mailu/ui/templates/manager/create.html:4
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/manager/access_list.html:4
+msgid "Anonymous Email Access"
+msgstr "匿名邮箱权限"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/manager/access_list.html:20
+msgid "User"
+msgstr "用户"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/manager/create.html:4
 msgid "Add a manager"
 msgstr "添加一个管理员"
 
-#: mailu/ui/templates/manager/list.html:4
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/manager/list.html:4
 msgid "Manager list"
 msgstr "管理员列表"
 
-#: mailu/ui/templates/manager/list.html:12
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/manager/list.html:12
 msgid "Add manager"
 msgstr "添加管理员"
 
-#: mailu/ui/templates/relay/create.html:4
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/quarantine/confirm_delete.html:3
+msgid "Flush all held messages"
+msgstr "清空所有暂存邮件"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/quarantine/confirm_delete.html:5
+msgid "Delete held message"
+msgstr "删除暂存邮件"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/quarantine/confirm_delete.html:11
+#, python-format
+msgid "Permanently delete all %(count)s held messages visible to you and their metadata?"
+msgstr "确定永久删除你可见的全部 %(count)s 封暂存邮件及其元数据吗？"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/quarantine/confirm_delete.html:13
+msgid "Permanently delete this saved message and its metadata?"
+msgstr "确定永久删除这封暂存邮件及其元数据吗？"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/quarantine/confirm_delete.html:14
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/quarantine/list.html:24
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/quarantine/release.html:9
+msgid "(no subject)"
+msgstr "（无主题）"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/quarantine/confirm_delete.html:18
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/quarantine/detail.html:34
+msgid "Delete permanently"
+msgstr "永久删除"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/quarantine/detail.html:2
+msgid "Quarantined message"
+msgstr "已隔离邮件"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/quarantine/detail.html:6
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/quarantine/list.html:12
+msgid "Received"
+msgstr "接收时间"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/quarantine/detail.html:8
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/quarantine/list.html:15
+msgid "Recipients"
+msgstr "收件人"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/quarantine/detail.html:9
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/quarantine/list.html:16
+msgid "Score"
+msgstr "评分"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/quarantine/detail.html:10
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/quarantine/list.html:17
+msgid "Size"
+msgstr "大小"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/quarantine/detail.html:13
+msgid "Spam symbols"
+msgstr "垃圾邮件特征"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/quarantine/detail.html:23
+msgid "Additional scan data"
+msgstr "附加扫描信息"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/quarantine/detail.html:31
+msgid "Message preview"
+msgstr "邮件预览"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/quarantine/detail.html:33
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/quarantine/list.html:39
+msgid "Release"
+msgstr "放行"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/quarantine/detail.html:35
+msgid "Back"
+msgstr "返回"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/quarantine/list.html:3
+msgid "Review rejected and greylisted messages, then release or remove their saved copies."
+msgstr "查看被拒收或进入灰名单的邮件，决定放行投递或删除暂存副本。"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/quarantine/list.html:6
+msgid "Flush all"
+msgstr "全部清空"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/quarantine/list.html:13
+msgid "Subject"
+msgstr "主题"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/quarantine/list.html:14
+msgid "Sender"
+msgstr "发件人"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/quarantine/list.html:32
+msgid "Release now"
+msgstr "立即放行"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/quarantine/list.html:34
+msgid "Greylisted · awaiting retry"
+msgstr "已进灰名单 · 等待对方重试"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/quarantine/list.html:36
+msgid "Delete copy"
+msgstr "删除副本"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/quarantine/list.html:38
+msgid "View"
+msgstr "查看"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/quarantine/release.html:2
+msgid "Release greylisted message"
+msgstr "放行灰名单邮件"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/quarantine/release.html:2
+msgid "Release quarantined message"
+msgstr "放行已隔离邮件"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/quarantine/release.html:5
+msgid "Re-inject this saved message through Mailu to the selected recipients now, without waiting for the sender to retry."
+msgstr "无需等待发件方重试，立即通过 Mailu 将此暂存邮件投递给所选收件人。"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/quarantine/release.html:5
+msgid "Choose which recipients should receive this quarantined message. Mailu will apply its normal delivery routing."
+msgstr "选择应接收此隔离邮件的收件人，Mailu 将按正常路由规则投递。"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/quarantine/release.html:17
+msgid "Release selected"
+msgstr "放行所选"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/relay/create.html:4
 msgid "New relay domain"
 msgstr "新的中继域"
 
-#: mailu/ui/templates/relay/edit.html:4
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/relay/edit.html:4
 msgid "Edit relayed domain"
 msgstr "编辑中继域"
 
-#: mailu/ui/templates/relay/list.html:4
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/relay/list.html:4
 msgid "Relayed domain list"
 msgstr "中继域列表"
 
-#: mailu/ui/templates/relay/list.html:9
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/relay/list.html:9
 msgid "New relayed domain"
 msgstr "新的中继域"
 
-#: mailu/ui/templates/token/create.html:4
-msgid "Create an authentication token"
-msgstr "创建一个认证令牌"
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/token/create.html:13
+msgid "Create one token per email app or device. Copy the token below before saving: it cannot be displayed again. Save it in your app's password field for both incoming and outgoing mail, then let the app remember it."
+msgstr "建议为每个邮件客户端或设备创建独立令牌。保存前请先复制下方令牌（保存后将无法再次查看），并在客户端收发邮件密码栏中填入并记住它。"
 
-#: mailu/ui/templates/token/list.html:12
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/token/list.html:12
 msgid "New token"
 msgstr "新令牌"
 
-#: mailu/ui/templates/token/list.html:20
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/token/list.html:17
+msgid "Authentication tokens are designed to be set once and forgotten in your email app (MUA). Create one per app or device, paste it into the app's incoming and outgoing mail password fields, and save it there. The app will reuse it automatically; you do not need to enter it each time."
+msgstr "认证令牌专为邮件客户端（MUA）一次配置、长期使用而设计。请为每个应用或设备分别创建，将其粘贴到客户端的收件与发件密码栏中保存，之后客户端会自动复用，无需每次手动输入。"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/token/list.html:18
+msgid "Give each token a recognizable app or device name. Delete its token when you stop using that app or device, or if the token is exposed. Saved tokens cannot be displayed again."
+msgstr "请为每个令牌备注易于辨认的应用或设备名称。停用对应设备或怀疑令牌泄露时请立即删除。已保存的令牌无法再次查看。"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/token/list.html:19
+msgid "Manage mail apps signed in with OAuth"
+msgstr "管理通过 OAuth 登录的邮件应用"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/token/list.html:25
 msgid "ID"
 msgstr "ID"
 
-#: mailu/ui/templates/user/create.html:4
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/user/create.html:4
 msgid "New user"
 msgstr "新用户"
 
-#: mailu/ui/templates/user/create.html:15
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/user/create.html:17
 msgid "General"
 msgstr "通用"
 
-#: mailu/ui/templates/user/create.html:23
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/user/create.html:20
+msgid "A one-time account setup link will be generated after the account is created. The user can use it to choose a password or set up a passkey."
+msgstr "创建账户后将生成一个一次性初始化链接，用户可通过该链接自行设置密码或绑定通行密钥。"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/user/create.html:34
+msgid "Account setup and recovery"
+msgstr "账户初始化与恢复"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/user/create.html:37
+msgid "One-time account setup or recovery link, valid until"
+msgstr "一次性账户初始化/恢复链接，有效期至"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/user/create.html:38
+msgid "One-time account setup or recovery link"
+msgstr "一次性账户初始化/恢复链接"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/user/create.html:41
+msgid "Copy to clipboard"
+msgstr "复制到剪贴板"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/user/create.html:45
+msgid "Generate one-time setup or recovery link"
+msgstr "生成一次性初始化/恢复链接"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/user/create.html:46
+msgid "The link expires after the configured lifetime and can be used once to set a password or add a passkey to this account."
+msgstr "该链接会在设定的有效期后失效，且仅可使用一次，用于为此账户设置密码或添加通行密钥。"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/user/create.html:50
 msgid "Features and quotas"
 msgstr "功能和配额"
 
-#: mailu/ui/templates/user/edit.html:4
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/user/edit.html:4
 msgid "Edit user"
 msgstr "编辑用户"
 
-#: mailu/ui/templates/user/list.html:4
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/user/list.html:4
 msgid "User list"
 msgstr "用户列表"
 
-#: mailu/ui/templates/user/list.html:12
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/user/list.html:12
 msgid "Add user"
 msgstr "添加用户"
 
-#: mailu/ui/templates/user/list.html:20 mailu/ui/templates/user/settings.html:4
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/user/list.html:20
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/user/settings.html:4
 msgid "User settings"
 msgstr "用户设置"
 
-#: mailu/ui/templates/user/list.html:22
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/user/list.html:22
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/user/passkeys.html:3
+msgid "Passkeys"
+msgstr "通行密钥"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/user/list.html:23
 msgid "Features"
 msgstr "功能"
 
-#: mailu/ui/templates/user/password.html:4
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/user/list.html:39
+msgid "OAuth sessions"
+msgstr "OAuth 会话"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/user/passkey_create.html:3
+msgid "Add a passkey"
+msgstr "添加通行密钥"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/user/passkey_create.html:7
+msgid "Back to passkeys"
+msgstr "返回通行密钥列表"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/user/passkey_create.html:17
+msgid "Choose a name to identify this device in your passkey list."
+msgstr "为此设备起一个便于在通行密钥列表中辨认的名称。"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/user/passkey_create.html:20
+msgid "New passkey name (required)"
+msgstr "新通行密钥名称（必填）"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/user/passkey_create.html:25
+msgid "For example, your phone or laptop."
+msgstr "例如：我的手机或笔记本电脑。"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/user/passkey_create.html:27
+msgid "Add passkey"
+msgstr "添加通行密钥"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/user/passkeys.html:14
+msgid "Your administrator requires a passkey before you can continue. Add one now to finish signing in."
+msgstr "管理员要求在继续使用前绑定通行密钥，请立即添加以完成登录。"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/user/passkeys.html:17
+msgid "Details reflect the latest WebAuthn registration or sign-in. Older passkeys may not have all details recorded."
+msgstr "此处显示最近一次 WebAuthn 注册或登录的详细信息，较早创建的通行密钥可能不含全部记录。"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/user/passkeys.html:22
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/user/passkeys.html:43
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/user/signup.html:29
+msgid "Passkey"
+msgstr "通行密钥"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/user/passkeys.html:23
+msgid "Public key algorithm"
+msgstr "公钥算法"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/user/passkeys.html:25
+msgid "Last used"
+msgstr "上次使用"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/user/passkeys.html:26
+msgid "User present"
+msgstr "用户到场确认"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/user/passkeys.html:27
+msgid "User verified"
+msgstr "用户身份已核验"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/user/passkeys.html:28
+msgid "Device type"
+msgstr "设备类型"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/user/passkeys.html:29
+msgid "Backup eligible"
+msgstr "支持备份"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/user/passkeys.html:30
+msgid "Backed up"
+msgstr "已备份"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/user/passkeys.html:31
+msgid "Device-bound"
+msgstr "设备绑定"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/user/passkeys.html:32
+msgid "Attestation"
+msgstr "证明声明"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/user/passkeys.html:33
+msgid "Signature counter"
+msgstr "签名计数器"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/user/passkeys.html:34
+msgid "Authenticator ID (AAGUID)"
+msgstr "认证器 ID (AAGUID)"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/user/passkeys.html:47
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/user/passkeys.html:48
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/user/passkeys.html:49
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/user/passkeys.html:50
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/user/passkeys.html:51
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/user/passkeys.html:52
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/user/passkeys.html:53
+msgid "Unknown"
+msgstr "未知"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/user/passkeys.html:47
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/user/passkeys.html:48
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/user/passkeys.html:50
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/user/passkeys.html:51
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/user/passkeys.html:52
+msgid "Yes"
+msgstr "是"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/user/passkeys.html:47
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/user/passkeys.html:48
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/user/passkeys.html:50
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/user/passkeys.html:51
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/user/passkeys.html:52
+msgid "No"
+msgstr "否"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/user/passkeys.html:49
+msgid "Single-device"
+msgstr "单设备"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/user/passkeys.html:49
+msgid "Multi-device"
+msgstr "多设备"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/user/passkeys.html:58
+msgid "No passkeys registered"
+msgstr "尚未注册通行密钥"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/user/password.html:5
 msgid "Password update"
 msgstr "更新密码"
 
-#: mailu/ui/templates/user/reply.html:4
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/user/reply.html:2
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/user/reply.html:37
 msgid "Automatic reply"
 msgstr "自动回复"
 
-#: mailu/ui/templates/user/settings.html:27
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/user/reply.html:3
+msgid "Saved status:"
+msgstr "当前已保存状态："
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/user/reply.html:10
+msgid "Turn on automatic reply to edit your message and choose when it is sent. Turning it off keeps your saved settings."
+msgstr "开启自动回复后可编辑回复内容与生效时间；关闭时会保留已保存的设置。"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/user/reply.html:19
+msgid "Drag across the calendar to select your time away, or enter the dates below. On touch screens, press and hold to select."
+msgstr "可在日历上拖动选择不在办公室的日期范围，或在下方直接输入日期；触屏设备请长按选择。"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/user/reply.html:20
+msgid "Away"
+msgstr "离开期间"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/user/reply.html:20
+msgid "Today"
+msgstr "今天"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/user/reply.html:22
+msgid "Replies are sent on every selected day, including the last day."
+msgstr "所选范围内的每一天（含结束当天）都会发送自动回复。"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/user/reply.html:23
+msgid "Dates follow the mail server timezone:"
+msgstr "日期按邮件服务器时区计算："
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/user/reply.html:23
+msgid "Replies stop at the end of the last day away."
+msgstr "自动回复将在结束日期当天结束时停止。"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/user/reply.html:29
+msgid "Your automatic reply"
+msgstr "你的自动回复内容"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/user/reply.html:32
+msgid "Leave the subject empty to reply using the original message subject."
+msgstr "主题留空时将默认使用原邮件主题进行回复。"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/user/reply.html:41
+msgid "Could not load the preview. Try again."
+msgstr "无法加载预览，请重试。"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/user/settings.html:14
+msgid "No authentication tokens are configured for this account. Create a token to connect your email app, and save it in the app's password fields for incoming and outgoing mail."
+msgstr "此账户尚未配置认证令牌。请创建一个令牌用于连接邮件客户端，并将其保存到客户端的收发邮件密码栏中。"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/user/settings.html:49
 msgid "Auto-forward"
 msgstr "自动转发"
 
-#: mailu/ui/templates/user/signup_domain.html:8
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/user/settings.html:59
+msgid "Advanced: OpenPGP"
+msgstr "高级：OpenPGP"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/user/settings.html:60
+msgid "Upload your ASCII-armored public key to publish it through Web Key Directory (WKD). The key must include a user ID matching this email address. Active aliases currently routed to your mailbox are also published when the key includes a matching user ID for the alias."
+msgstr "上传你的 ASCII 封装公钥以通过 Web Key Directory (WKD) 发布。公钥必须包含与此邮箱匹配的用户 ID；若包含指向本邮箱的活动别名 ID，对应别名也会一并发布。"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/user/signup.html:25
+msgid "This server requires passkeys. Create your account with a passkey."
+msgstr "此服务器要求使用通行密钥，请使用通行密钥创建账户。"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/user/signup.html:26
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/user/signup.html:34
+msgid "Sign up with a passkey"
+msgstr "使用通行密钥注册"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/user/signup.html:28
+msgid "Signup method"
+msgstr "注册方式"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/user/signup.html:33
+msgid "Create your account with a passkey. You can use it to sign in without a password."
+msgstr "使用通行密钥创建账户，之后无需密码即可登录。"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/user/signup.html:37
+msgid "Create your account with a password."
+msgstr "使用密码创建账户。"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/user/signup.html:39
+msgid "Sign up with a password"
+msgstr "使用密码注册"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/user/signup_domain.html:8
 msgid "pick a domain for the new account"
 msgstr "为新用户选择一个域名"
 
-#: mailu/ui/templates/user/signup_domain.html:15
-msgid "Domain"
-msgstr "域名"
-
-#: mailu/ui/templates/user/signup_domain.html:16
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/templates/user/signup_domain.html:16
 msgid "Available slots"
 msgstr "可用"
 
-#: mailu/ui/templates/macros.html:105
-msgid "Search"
-msgstr "搜索:"
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/views/admins.py:27
+#, python-format
+msgid "Added %(count)s global administrators."
+msgstr "已添加 %(count)s 位全局管理员。"
 
-#: mailu/ui/templates/macros.html:106
-msgid "Show _MENU_ entries"
-msgstr "显示 _MENU_ 条记录"
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/views/base.py:41
+msgid "This preview expired or was already sent. Preview your message again."
+msgstr "此预览已过期或已发送，请重新预览公告内容。"
 
-#: mailu/ui/templates/macros.html:107
-msgid "No matching records found"
-msgstr "没有找到匹配的记录"
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/views/base.py:48
+#, python-format
+msgid "%(sent)s delivered; %(failed)s failed."
+msgstr "已投递 %(sent)s 封；失败 %(failed)s 封。"
 
-#: mailu/ui/templates/macros.html:108
-msgid "Previous"
-msgstr "上页"
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/views/base.py:63
+#, python-format
+msgid "Test email sent to %(email)s."
+msgstr "测试邮件已发送至 %(email)s。"
 
-#: mailu/ui/templates/macros.html:109
-msgid "Next"
-msgstr "下页"
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/views/base.py:65
+msgid "The test email could not be delivered. Your draft is unchanged."
+msgstr "测试邮件未能投递，你的草稿内容未受影响。"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/views/base.py:69
+msgid "This retry expired. Start a new announcement to choose all recipients again."
+msgstr "此重试会话已过期，请新建公告以重新选择全部收件人。"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/views/base.py:198
+#, python-format
+msgid "A newer LD release is available: %(version)s."
+msgstr "发现更新的 LD 发行版：%(version)s。"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/views/base.py:202
+msgid "This instance is up to date."
+msgstr "当前实例已是最新版本。"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/views/base.py:204
+msgid "Update checks are disabled in configuration."
+msgstr "配置中已关闭更新检查。"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/views/base.py:206
+msgid "Unable to check for updates right now."
+msgstr "暂时无法检查更新，请稍后重试。"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/views/domains.py:156
+#, python-format
+msgid "generate a DKIM key for %(domain)s"
+msgstr "为域名 %(domain)s 生成 DKIM 密钥"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/views/domains.py:190
+#, python-format
+msgid "delete DKIM key hash %(selector)s"
+msgstr "删除 DKIM 密钥选择器 %(selector)s"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/views/domains.py:193
+#, python-format
+msgid "enable DKIM signing for DKIM key hash %(selector)s"
+msgstr "启用 DKIM 密钥选择器 %(selector)s 签名"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/views/domains.py:194
+#, python-format
+msgid "retire DKIM key hash %(selector)s"
+msgstr "停用 DKIM 密钥选择器 %(selector)s"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/views/managers.py:29
+#, python-format
+msgid "Added %(count)s domain managers."
+msgstr "已添加 %(count)s 位域管理员。"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/views/managers.py:92
+msgid "Access changed while you were editing. Review the selected accounts and try again."
+msgstr "在你编辑期间权限已发生变化，请核对所选账户后重试。"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/views/managers.py:94
+#, python-format
+msgid "Granted access to %(count)s accounts."
+msgstr "已为 %(count)s 个账户授予权限。"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/views/passkeys.py:218
+msgid "Passkey deleted"
+msgstr "通行密钥已删除"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/views/spam_settings.py:47
+msgid "No quarantined messages are available in your mailboxes for this period; no test email was sent."
+msgstr "当前周期内你的邮箱中没有隔离邮件，未发送测试邮件。"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/views/spam_settings.py:55
+#, python-format
+msgid "A test summary was sent to %(email)s."
+msgstr "测试摘要邮件已发送至 %(email)s。"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/views/spam_settings.py:58
+msgid "The test summary could not be delivered."
+msgstr "测试摘要邮件未能投递。"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/views/spam_settings.py:64
+msgid "Spam settings saved."
+msgstr "反垃圾设置已保存。"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/views/tokens.py:127
+#, python-format
+msgid "revoke OAuth access for %(client)s (grant #%(grant_id)s)"
+msgstr "撤销 %(client)s 的 OAuth 访问权限（授权 #%(grant_id)s）"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/views/tokens.py:136
+#, python-format
+msgid "force %(client)s (grant #%(grant_id)s) to authenticate again by expiring its OAuth tokens"
+msgstr "使 %(client)s（授权 #%(grant_id)s）的 OAuth 令牌过期并强制其重新认证"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/views/users.py:147
+msgid "Enter a valid OpenPGP public key for this email address."
+msgstr "请输入与此邮箱地址匹配的有效 OpenPGP 公钥。"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/views/users.py:153
+msgid "Destination email address is missing"
+msgstr "缺少目标邮箱地址"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/views/users.py:259
+msgid "Automatic reply is off. Your saved message and dates have been kept."
+msgstr "自动回复已关闭，原有回复内容和日期设置已保留。"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/views/users.py:284
+#, python-format
+msgid "Auto-reply message updated for %(user)s"
+msgstr "已更新 %(user)s 的自动回复设置"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/views/users.py:289
+msgid "Off"
+msgstr "关闭"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/views/users.py:293
+msgid "Scheduled"
+msgstr "已排期"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/views/users.py:295
+msgid "Ended"
+msgstr "已结束"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/views/users.py:307
+msgid "Your session expired. Reload the page and try again."
+msgstr "当前会话已过期，请刷新页面后重试。"
+
+#: D:/AgentWork/Mailu_LDVersion/core/admin/mailu/ui/views/users.py:310
+msgid "The message is too long."
+msgstr "消息内容过长。"
+
+#~ msgid "Reply body"
+#~ msgstr "回复正文"
+
+#~ msgid "Start of vacation"
+#~ msgstr "假期开始"
+
+#~ msgid "End of vacation"
+#~ msgstr "假期结束"
+
+#~ msgid "Update"
+#~ msgstr "更新"
+
+#~ msgid "Your token (write it down, as it will never be displayed again)"
+#~ msgstr "您的令牌（请记录，它只显示这一次）"
+
+#~ msgid "Admin email"
+#~ msgstr "管理员邮箱"
+
+#~ msgid "Manager email"
+#~ msgstr "管理员邮箱"
+
+#~ msgid "Public announcement"
+#~ msgstr "公开公告"
+
+#~ msgid "Regenerate keys"
+#~ msgstr "重新生成秘钥"
+
+#~ msgid "Generate keys"
+#~ msgstr "生成秘钥"

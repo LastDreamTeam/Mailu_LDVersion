@@ -134,6 +134,12 @@
         <p>{% trans %}Antispam{% endtrans %}</p>
         </a>
       </li>
+      <li class="nav-item" role="none">
+        <a href="{{ url_for('.update_status') }}" class="nav-link" role="menuitem">
+        <i class="nav-icon fa-solid fa-arrows-rotate"></i>
+        <p>{% trans %}Version and updates{% endtrans %}</p>
+        </a>
+      </li>
       {%- endif %}
       {%- endif %}
 

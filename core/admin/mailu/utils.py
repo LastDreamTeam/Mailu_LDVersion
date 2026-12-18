@@ -207,13 +207,17 @@ def get_locale_name(locale=None):
 
 def get_locale():
     """ selects locale for translation """
+    default_locale = app.config.get('BABEL_DEFAULT_LOCALE', 'zh')
+    if default_locale not in app.config.translations:
+        default_locale = 'zh' if 'zh' in app.config.translations else 'en'
+    follow_browser = str(app.config.get('LD_LOCALE_FOLLOW_BROWSER', False)).lower() in ('1', 'true', 'yes', 'on')
     if not app.config['SESSION_COOKIE_NAME'] in flask.request.cookies:
-        return _browser_locale()
+        return _browser_locale() if follow_browser else default_locale
     language = flask.session.get('language')
     if language == 'zh_Hant_TW':
         language = flask.session['language'] = 'zh_Hant'
     if not language in app.config.translations:
-        language = _browser_locale()
+        language = _browser_locale() if follow_browser else default_locale
         flask.session['language'] = language
     return language
 
@@ -657,14 +661,19 @@ def gen_temp_token(email, session):
     return token
 
 def isBadOrPwned(form):
+    if str(app.config.get('LD_DISABLE_PWNED_CHECK', False)).lower() in ('1', 'true', 'yes', 'on'):
+        return None
     try:
         if len(form.pw.data) < 8:
-            return "This password is too short."
+            return flask_babel.gettext("This password is too short.")
         breaches = int(form.pwned.data)
     except ValueError:
         breaches = -1
     if breaches > 0:
-        return f"This password appears in {breaches} data breaches! It is not unique; please change it."
+        return flask_babel.gettext(
+            "This password appears in %(breaches)s data breaches! It is not unique; please change it.",
+            breaches=breaches,
+        )
     return None
 
 def formatCSVField(field):

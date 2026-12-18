@@ -3,6 +3,7 @@
 $config = array();
 
 // Generals
+$config['language'] = '{{ DEFAULT_LANGUAGE or "zh_CN" }}';
 $config['db_dsnw'] = '{{ DB_DSNW }}';
 $config['temp_dir'] = '/dev/shm/';
 $config['des_key'] = '{{ ROUNDCUBE_KEY }}';

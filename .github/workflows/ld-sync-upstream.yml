@@ -1,0 +1,30 @@
+name: 同步上游 Mailu 至 main 与 master
+
+on:
+  schedule:
+    - cron: '0 */6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ld-sync-upstream
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    if: github.repository == 'LastDreamTeam/Mailu_LDVersion'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: true
+      - name: 快进同步上游 master 至 main 与 master
+        run: |
+          set -euo pipefail
+          git remote add upstream https://github.com/Mailu/Mailu.git
+          git fetch --no-tags upstream master
+          git push origin refs/remotes/upstream/master:refs/heads/main
+          git push origin refs/remotes/upstream/master:refs/heads/master

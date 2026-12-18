@@ -1,4 +1,4 @@
-from mailu import models, utils, announcements, oauth2, webmail
+from mailu import models, utils, announcements, oauth2, webmail, ld_update
 from mailu.ui import ui, forms, access
 
 import hashlib
@@ -182,3 +182,26 @@ def thunderbird_oauth_updates():
 @ui.route('/webui_antispam', methods=['GET'])
 def antispam():
     return flask.render_template('antispam.html')
+
+
+@ui.route('/update', methods=['GET', 'POST'])
+@access.global_admin
+def update_status():
+    form = forms.UpdateCheckForm()
+    force = False
+    if form.validate_on_submit():
+        force = True
+    status = ld_update.check_for_updates(app.config, force=force)
+    if force:
+        if status['status'] == 'update_available':
+            flask.flash(
+                utils.flask_babel.gettext('A newer LD release is available: %(version)s.', version=status['latest_version']),
+                'info',
+            )
+        elif status['status'] == 'up_to_date':
+            flask.flash(utils.flask_babel.gettext('This instance is up to date.'), 'success')
+        elif status['status'] == 'disabled':
+            flask.flash(utils.flask_babel.gettext('Update checks are disabled in configuration.'), 'warning')
+        else:
+            flask.flash(utils.flask_babel.gettext('Unable to check for updates right now.'), 'warning')
+    return flask.render_template('update.html', form=form, update=status)

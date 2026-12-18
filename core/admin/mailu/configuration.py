@@ -10,8 +10,15 @@ import ipaddress
 DEFAULT_CONFIG = {
     # Specific to the admin UI
     'DOCKER_SOCKET': 'unix:///var/run/docker.sock',
-    'BABEL_DEFAULT_LOCALE': 'en',
+    'BABEL_DEFAULT_LOCALE': 'zh',
     'BABEL_DEFAULT_TIMEZONE': 'UTC',
+    'LD_LOCALE_FOLLOW_BROWSER': False,
+    'LD_DISABLE_PWNED_CHECK': False,
+    'LD_UPDATE_CHECK': True,
+    'LD_UPDATE_CHANNEL': 'main_ld',
+    'LD_UPDATE_MANIFEST_URL': 'https://raw.githubusercontent.com/LastDreamTeam/Mailu_LDVersion/main_ld/ld-release.json',
+    'LD_UPDATE_CHECK_INTERVAL': 86400,
+    'LD_REPO_URL': 'https://github.com/LastDreamTeam/Mailu_LDVersion',
     'BOOTSTRAP_SERVE_LOCAL': True,
     'RATELIMIT_STORAGE_URL': '',
     'DEBUG': False,
@@ -253,8 +260,9 @@ class ConfigManager:
         self.config['DEFAULT_SPAM_THRESHOLD'] = int(self.config['DEFAULT_SPAM_THRESHOLD'])
         self.config['ANONMAIL_MAX_RETRIES'] = int(self.config['ANONMAIL_MAX_RETRIES'])
         self.config['PROXY_AUTH_WHITELIST'] = set(ipaddress.ip_network(cidr, False) for cidr in (cidr.strip() for cidr in self.config['PROXY_AUTH_WHITELIST'].split(',')) if cidr)
+        self.config['LD_UPDATE_CHECK_INTERVAL'] = int(self.config['LD_UPDATE_CHECK_INTERVAL'])
         try:
-            self.config['MAILU_VERSION'] = open('/version', 'r').read()
+            self.config['MAILU_VERSION'] = open('/version', 'r').read().strip()
         except FileNotFoundError:
             pass
 

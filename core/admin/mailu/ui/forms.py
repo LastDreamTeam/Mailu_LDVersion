@@ -374,3 +374,7 @@ class AnnouncementForm(flask_wtf.FlaskForm):
     announcement_body = fields.StringField(_('Announcement body'),
         [validators.DataRequired(), validators.Length(max=100000)], widget=widgets.TextArea())
     submit = fields.SubmitField(_('Send'))
+
+
+class UpdateCheckForm(flask_wtf.FlaskForm):
+    submit = fields.SubmitField(_('Check now'))

@@ -1,0 +1,9 @@
+{
+  "tag_name": "ld-2026.12.18.1",
+  "version": "master+ld.20261218.1",
+  "target_commitish": "main_ld",
+  "name": "Mailu LD 2026.12.18.1 · 默认简体中文、完整汉化与 main_ld 更新检查",
+  "html_url": "https://github.com/LastDreamTeam/Mailu_LDVersion/releases/tag/ld-2026.12.18.1",
+  "upstream_commit": "dbc84c33f25224a68714e2268eb620a06849fd0f",
+  "body": "基于上游 Mailu 最新 master，管理后台与 Webmail 默认使用简体中文，补齐管理后台全部中文译文，新增 main_ld 分支更新检查渠道。"
+}

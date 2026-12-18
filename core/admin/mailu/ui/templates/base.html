@@ -80,16 +80,20 @@
         </div>
       </main>
       <footer class="app-footer">
-        Built with <i class="fa-solid fa-heart text-danger" aria-hidden="true"></i><span class="visually-hidden">love</span>
-        using <a href="https://flask.palletsprojects.com/">Flask</a>
-        and <a href="https://adminlte.io/themes/v4/">AdminLTE</a>.
+        {% trans %}Built with{% endtrans %} <i class="fa-solid fa-heart text-danger" aria-hidden="true"></i><span class="visually-hidden">love</span>
+        <a href="https://flask.palletsprojects.com/">Flask</a> &amp; <a href="https://adminlte.io/themes/v4/">AdminLTE</a>.
         <span class="float-end">
           <i class="fa-solid fa-code-branch" aria-hidden="true"></i><span class="visually-hidden">fork</span>
-          on <a href="https://github.com/Mailu/Mailu">Github</a>
+          <a href="{{ config['LD_REPO_URL'] }}" target="_blank" rel="noreferrer">Mailu LD ({{ config['LD_UPDATE_CHANNEL'] }})</a>
+          · <a href="https://github.com/Mailu/Mailu" target="_blank" rel="noreferrer">{% trans %}Upstream{% endtrans %}</a>
         </span>
         <div class="mailu-version">
           <span class="float-end">
+            {% if current_user.is_authenticated and current_user.global_admin %}
+            <a href="{{ url_for('.update_status') }}">{{ config["MAILU_VERSION"] }}</a>
+            {% else %}
             {{ config["MAILU_VERSION"] }}
+            {% endif %}
           </span>
         </div>
       </footer>
